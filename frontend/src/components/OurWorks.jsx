@@ -8,10 +8,10 @@ const STEP_MS = 2000
 const L = '/images/lifestyle/'
 
 const STUDIO_SHOTS = [
-  { id: 'full-face', src: mediaUrl(`${L}mood-full-face.jpg`), title: 'Matte Black Racer', label: 'Full Face', to: '/san-pham?danh-muc=full-face' },
-  { id: 'three-quarter', src: mediaUrl(`${L}mood-three-quarter.jpg`), title: 'Vintage Pinstripe', label: '3/4', to: '/san-pham?danh-muc=three-quarter' },
-  { id: 'open-face', src: mediaUrl(`${L}mood-open-face.jpg`), title: 'Open Face Stripe', label: 'Open Face', to: '/san-pham?danh-muc=open-face' },
-  { id: 'flame', src: mediaUrl(`${L}mood-large-size.jpg`), title: 'Red Flame', label: 'Large Size', to: '/san-pham' },
+  { id: 'full-face', src: mediaUrl(`${L}mood-full-face.webp`), title: 'Matte Black Racer', label: 'Full Face', to: '/san-pham?danh-muc=full-face' },
+  { id: 'three-quarter', src: mediaUrl(`${L}mood-three-quarter.webp`), title: 'Vintage Pinstripe', label: '3/4', to: '/san-pham?danh-muc=three-quarter' },
+  { id: 'open-face', src: mediaUrl(`${L}mood-open-face.webp`), title: 'Open Face Stripe', label: 'Open Face', to: '/san-pham?danh-muc=open-face' },
+  { id: 'flame', src: mediaUrl(`${L}mood-large-size.webp`), title: 'Red Flame', label: 'Large Size', to: '/san-pham' },
 ]
 
 // coverflow: the active card faces front, neighbours step back and turn away

@@ -130,7 +130,7 @@ export default function Contact() {
                 {/* line down to the seagull */}
                 <path d="M164 0C160 20 170 34 162 52" stroke="#3b2416" strokeWidth="1.6" fill="none" />
               </svg>
-              <img className="ct-poster__gull" src={mediaUrl('/images/favicon.png')} alt="" aria-hidden="true" />
+              <img className="ct-poster__gull" src={mediaUrl('/images/favicon.webp')} alt="" aria-hidden="true" />
             </div>
             {/* the helmet leaps out of the frame */}
             <img className="ct-poster__helmet" src={mediaUrl('/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp')} alt="" aria-hidden="true" />

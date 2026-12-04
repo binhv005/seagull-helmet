@@ -67,7 +67,7 @@ export default function Header() {
       <div className="navbar">
         <div className="container navbar__inner">
           <Link to="/" className="brand" aria-label="SEAGULL HELMETS">
-            <img src={mediaUrl('/images/logo.png')} alt="SEAGULL HELMETS" />
+            <img src={mediaUrl('/images/logo.webp')} alt="SEAGULL HELMETS" />
           </Link>
 
           <nav className="nav">{renderLinks(links)}</nav>

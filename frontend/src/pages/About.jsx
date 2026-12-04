@@ -13,16 +13,16 @@ const L = '/images/lifestyle/'
 const SPEC_ICONS = [IconShield, IconBadge, IconCheck]
 // photo strip along the bottom of the hero
 const HERO_STRIP = [
-  `${L}workshop-wide.jpg`,
-  `${L}mood-open-face.jpg`,
-  `${L}ride-your-style.jpg`,
-  `${L}flying-tigers-table.jpg`,
-  `${L}mood-three-quarter.jpg`,
-  `${L}mood-full-face.jpg`,
-  `${L}mexican-butcher-wide.jpg`,
-  `${L}mood-large-size.jpg`,
+  `${L}workshop-wide.webp`,
+  `${L}mood-open-face.webp`,
+  `${L}ride-your-style.webp`,
+  `${L}flying-tigers-table.webp`,
+  `${L}mood-three-quarter.webp`,
+  `${L}mood-full-face.webp`,
+  `${L}mexican-butcher-wide.webp`,
+  `${L}mood-large-size.webp`,
 ].map(mediaUrl)
-const VALUE_PHOTOS = [`${L}mood-three-quarter.jpg`, `${L}mood-full-face.jpg`, `${L}mood-open-face.jpg`].map(mediaUrl)
+const VALUE_PHOTOS = [`${L}mood-three-quarter.webp`, `${L}mood-full-face.webp`, `${L}mood-open-face.webp`].map(mediaUrl)
 
 // organic paint splash in brand orange
 function Splash({ className = '' }) {
@@ -125,7 +125,7 @@ export default function About() {
       {/* brand story on an orange-tinted rider photo */}
       <section className="ab-story">
         <div className="ab-story__photo">
-          <img src={`${L}ride-your-style.jpg`} alt="" loading="lazy" />
+          <img src={mediaUrl(`${L}ride-your-style.webp`)} alt="" loading="lazy" />
         </div>
         <Splash className="ab-story__splash" />
         <div className="container ab-story__inner">
@@ -149,7 +149,7 @@ export default function About() {
       {/* best seller with key specs and store numbers */}
       {top && (
         <section className="ab-top">
-          <img className="ab-top__ghost" src={`${L}mood-three-quarter.jpg`} alt="" loading="lazy" />
+          <img className="ab-top__ghost" src={mediaUrl(`${L}mood-three-quarter.webp`)} alt="" loading="lazy" />
           <div className="container ab-top__inner">
             <h2 className="ab-split ab-top__title">
               <strong>{top.sku}</strong> {pick(top.name).replace(top.sku, '').trim()}
@@ -211,7 +211,7 @@ export default function About() {
           </h2>
         </div>
         <div className="ab-visit">
-          <img src={`${L}flying-tigers-wide.jpg`} alt="" loading="lazy" />
+          <img src={mediaUrl(`${L}flying-tigers-wide.webp`)} alt="" loading="lazy" />
           <Splash className="ab-visit__splash" />
           <div className="ab-visit__card">
             <h3>{a.visitTitle}</h3>

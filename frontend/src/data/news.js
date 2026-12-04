@@ -1,7 +1,7 @@
 export const news = [
   {
     id: 'nhan-biet-mu-bao-hiem-chinh-hang',
-    cover: '/images/lifestyle/mood-open-face.jpg',
+    cover: '/images/lifestyle/mood-open-face.webp',
     date: '2026-10-14',
     helmets: ['/images/products/tw-777p/ivory.webp'],
     tag: {
@@ -99,7 +99,7 @@ export const news = [
   },
   {
     id: 'phoi-do-voi-mu-3-4-di-pho',
-    cover: '/images/lifestyle/mood-three-quarter.jpg',
+    cover: '/images/lifestyle/mood-three-quarter.webp',
     date: '2026-09-10',
     helmets: ['/images/products/tw-786-city/macchiato.webp', '/images/products/tw-786-city/basil-green.webp'],
     tag: {
@@ -195,7 +195,7 @@ export const news = [
   },
   {
     id: 'checklist-do-phuot-3-ngay',
-    cover: '/images/lifestyle/mood-full-face.jpg',
+    cover: '/images/lifestyle/mood-full-face.webp',
     date: '2026-08-05',
     helmets: ['/images/products/tw-500tx-f/matte-black.webp'],
     tag: {
@@ -228,7 +228,7 @@ export const news = [
   {
     id: 'ra-mat-tw-500tx-fc-mexican-butcher',
     featured: true,
-    cover: '/images/lifestyle/mexican-butcher-wide.jpg',
+    cover: '/images/lifestyle/mexican-butcher-wide.webp',
     date: '2026-10-05',
     helmets: ['/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp'],
     tag: { vi: 'Sản phẩm mới', en: 'New arrival' },
@@ -258,7 +258,7 @@ export const news = [
   {
     id: 'tw-786-flying-tigers-tri-an-huyen-thoai',
     spotlight: true,
-    cover: '/images/lifestyle/flying-tigers-wide.jpg',
+    cover: '/images/lifestyle/flying-tigers-wide.webp',
     date: '2026-09-18',
     helmets: ['/images/products/tw-786-flying-tigers/silver.webp', '/images/products/tw-786-flying-tigers/cream.webp', '/images/products/tw-786-flying-tigers/olive.webp'],
     tag: { vi: 'Bộ sưu tập', en: 'Collection' },
@@ -309,7 +309,7 @@ export const news = [
   },
   {
     id: 'cach-chon-size-mu-bao-hiem',
-    cover: '/images/lifestyle/workshop-wide.jpg',
+    cover: '/images/lifestyle/workshop-wide.webp',
     date: '2026-08-12',
     helmets: ['/images/products/tw-786-city/macchiato.webp', '/images/products/tw-500tx-fc/matte-black.webp', '/images/products/tw-781m/rose.webp'],
     tag: { vi: 'Cẩm nang', en: 'Guide' },
@@ -339,7 +339,7 @@ export const news = [
   {
     id: 'kinh-nghiem-phuot-xe-may',
     spotlight: true,
-    cover: '/images/lifestyle/ride-your-style.jpg',
+    cover: '/images/lifestyle/ride-your-style.webp',
     date: '2026-07-25',
     helmets: ['/images/products/tw-863/matte-black-white-stripe.webp', '/images/products/tw-980/flame-midnight-blue.webp'],
     tag: { vi: 'Phượt', en: 'Road trip' },

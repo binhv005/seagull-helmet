@@ -11,7 +11,7 @@ export function mediaUrl(path) {
   const cleanPath = path.replace(/^\/+/, '')
   const publicPath = CLOUD_FOLDER ? `${CLOUD_FOLDER}/${cleanPath}` : cleanPath
   const resourceType = VIDEO_EXT_RE.test(cleanPath) ? 'video' : 'image'
-  const transforms = resourceType === 'video' ? 'q_auto' : 'f_auto,q_auto'
+  const transforms = resourceType === 'video' ? 'q_auto' : 'f_webp,q_auto'
 
   return `https://res.cloudinary.com/${CLOUD_NAME}/${resourceType}/upload/${transforms}/${publicPath}`
 }

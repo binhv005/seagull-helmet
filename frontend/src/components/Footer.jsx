@@ -16,11 +16,11 @@ export default function Footer() {
   return (
     <footer className={`site-footer ${onDark ? 'site-footer--on-dark' : ''}`}>
       <div className="footer-banner" aria-hidden="true" />
-      <img className="footer-watermark" src={mediaUrl('/images/logo.png')} alt="" aria-hidden="true" loading="lazy" />
+      <img className="footer-watermark" src={mediaUrl('/images/logo.webp')} alt="" aria-hidden="true" loading="lazy" />
 
       <div className="container footer-grid">
         <div>
-          <img className="footer-logo" src={mediaUrl('/images/logo.png')} alt="SEAGULL HELMETS" />
+          <img className="footer-logo" src={mediaUrl('/images/logo.webp')} alt="SEAGULL HELMETS" />
           <p className="footer-about">{t.footer.about}</p>
           <SocialLinks />
         </div>

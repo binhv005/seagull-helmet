@@ -346,7 +346,7 @@ export default function Products() {
               </div>
 
               <Link to="/lookbook" className="shop-promo">
-                <img src={mediaUrl('/images/lifestyle/ride-your-style.jpg')} alt="" loading="lazy" />
+                <img src={mediaUrl('/images/lifestyle/ride-your-style.webp')} alt="" loading="lazy" />
                 <span>
                   <strong>{t.products.promoTitle}</strong>
                   <em>{t.products.promoCta} →</em>

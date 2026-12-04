@@ -103,7 +103,7 @@ describe('SEAGULL HELMETS Admin API & RBAC', () => {
     await request(app)
       .post('/api/admin/categories')
       .set('Authorization', `Bearer ${staffToken}`)
-      .send({ id: 'test-cat', name: { vi: 'Test', en: 'Test' }, image: '/images/logo.png' })
+      .send({ id: 'test-cat', name: { vi: 'Test', en: 'Test' }, image: '/images/logo.webp' })
       .expect(403)
 
     // Lock staff account -> subsequent requests blocked
@@ -132,13 +132,13 @@ describe('SEAGULL HELMETS Admin API & RBAC', () => {
     await request(app)
       .post('/api/admin/categories')
       .set('Authorization', `Bearer ${superToken}`)
-      .send({ id: 'carbon-series', name: { vi: 'Dòng Carbon', en: 'Carbon Series' }, image: '/images/logo.png', sortOrder: 10 })
+      .send({ id: 'carbon-series', name: { vi: 'Dòng Carbon', en: 'Carbon Series' }, image: '/images/logo.webp', sortOrder: 10 })
       .expect(201)
 
     await request(app)
       .put('/api/admin/categories/carbon-series')
       .set('Authorization', `Bearer ${superToken}`)
-      .send({ name: { vi: 'Dòng Carbon Pro', en: 'Carbon Pro Series' }, image: '/images/logo.png', sortOrder: 10 })
+      .send({ name: { vi: 'Dòng Carbon Pro', en: 'Carbon Pro Series' }, image: '/images/logo.webp', sortOrder: 10 })
       .expect(200)
 
     // Create product in new category and verify public storefront endpoint returns it
@@ -153,7 +153,7 @@ describe('SEAGULL HELMETS Admin API & RBAC', () => {
         badge: 'new',
         featured: true,
         sizes: ['M', 'L'],
-        variants: [{ id: 'matte-carbon', image: '/images/logo.png', color: { vi: 'Carbon mờ', en: 'Matte Carbon' }, colorFamily: 'black' }],
+        variants: [{ id: 'matte-carbon', image: '/images/logo.webp', color: { vi: 'Carbon mờ', en: 'Matte Carbon' }, colorFamily: 'black' }],
         name: { vi: 'Mũ Carbon SG-01', en: 'SG-01 Carbon Helmet' },
         short: { vi: 'Siêu nhẹ', en: 'Ultra light' },
         desc: { vi: 'Vỏ sợi carbon nguyên khối', en: 'Full carbon fiber shell' },

@@ -34,7 +34,7 @@ export default function PromoBanner() {
         <span className="pb__panel" aria-hidden="true" />
 
         <div className="pb__brand">
-          <img src={mediaUrl('/images/logo.png')} alt="SEAGULL HELMETS" />
+          <img src={mediaUrl('/images/logo.webp')} alt="SEAGULL HELMETS" />
           <small>{b.store}</small>
         </div>
 

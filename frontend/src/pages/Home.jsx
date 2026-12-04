@@ -52,7 +52,7 @@ export default function Home() {
       <section className="video-band">
         <video
           src={mediaUrl('/video/helmet-tech.mp4')}
-          poster={mediaUrl('/video/helmet-tech-poster.jpg')}
+          poster={mediaUrl('/video/helmet-tech-poster.webp')}
           autoPlay
           muted
           loop

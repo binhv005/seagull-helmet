@@ -14,7 +14,7 @@ rootEl.style.setProperty('--bg-footer-top', `url('${mediaUrl('/images/footer-top
 
 const faviconEl = document.querySelector('link[rel="icon"]')
 if (faviconEl) {
-  faviconEl.setAttribute('href', mediaUrl('/images/favicon.png'))
+  faviconEl.setAttribute('href', mediaUrl('/images/favicon.webp'))
 }
 
 ReactDOM.createRoot(document.getElementById('root')).render(

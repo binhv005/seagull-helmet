@@ -126,7 +126,7 @@ export default function HeroCinematic() {
         ref={videoRef}
         className="cine__video"
         src={mediaUrl('/video/hero-ride.mp4')}
-        poster={mediaUrl('/video/hero-ride-poster.jpg')}
+        poster={mediaUrl('/video/hero-ride-poster.webp')}
         muted
         loop
         playsInline

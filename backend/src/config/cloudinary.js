@@ -38,7 +38,7 @@ export function toCloudinaryUrl(mediaPath) {
   const folder = env.cloudinary.folder.replace(/^\/+|\/+$/g, '')
   const publicPath = folder ? `${folder}/${cleanPath}` : cleanPath
   const resourceType = isVideoPath(cleanPath) ? 'video' : 'image'
-  const transforms = resourceType === 'video' ? 'q_auto' : 'f_auto,q_auto'
+  const transforms = resourceType === 'video' ? 'q_auto' : 'f_webp,q_auto'
 
   return `https://res.cloudinary.com/${cloudName}/${resourceType}/upload/${transforms}/${publicPath}`
 }

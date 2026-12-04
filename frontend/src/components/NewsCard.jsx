@@ -19,7 +19,7 @@ export default function NewsCard({ item, variant = 0 }) {
 
   const brand = (
     <span className="news-card__brand">
-      <img src={mediaUrl('/images/favicon.png')} alt="" />
+      <img src={mediaUrl('/images/favicon.webp')} alt="" />
       {t.news.channel}
     </span>
   )

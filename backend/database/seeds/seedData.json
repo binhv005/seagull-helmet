@@ -2181,7 +2181,7 @@
         "en": "For lovers of aviation history and vintage style who want a 3/4 helmet with a story."
       },
       "product": "tw-786-flying-tigers",
-      "cover": "/images/lifestyle/flying-tigers-wide.jpg",
+      "cover": "/images/lifestyle/flying-tigers-wide.webp",
       "name": "Ride with Legend",
       "line": "TW-786 Flying Tigers",
       "tagline": {
@@ -2194,7 +2194,7 @@
       },
       "gallery": [
         {
-          "src": "/images/lifestyle/flying-tigers-table.jpg",
+          "src": "/images/lifestyle/flying-tigers-table.webp",
           "kind": "photo"
         },
         {
@@ -2202,7 +2202,7 @@
           "kind": "cutout"
         },
         {
-          "src": "/images/lifestyle/mood-three-quarter.jpg",
+          "src": "/images/lifestyle/mood-three-quarter.webp",
           "kind": "photo"
         }
       ]
@@ -2214,7 +2214,7 @@
         "en": "For chopper and café racer riders who want to stand out on every road."
       },
       "product": "tw-500tx-fc-mexican-butcher",
-      "cover": "/images/lifestyle/mexican-butcher-wide.jpg",
+      "cover": "/images/lifestyle/mexican-butcher-wide.webp",
       "name": "Wild & Free",
       "line": "TW-500TX-FC Mexican Butcher",
       "tagline": {
@@ -2231,7 +2231,7 @@
           "kind": "cutout"
         },
         {
-          "src": "/images/lifestyle/mood-full-face.jpg",
+          "src": "/images/lifestyle/mood-full-face.webp",
           "kind": "photo"
         },
         {
@@ -2247,7 +2247,7 @@
         "en": "For Gen Z and Millennials riding the city every day who like a light, refined look."
       },
       "product": "tw-786-city",
-      "cover": "/images/lifestyle/ride-your-style.jpg",
+      "cover": "/images/lifestyle/ride-your-style.webp",
       "name": "Ride Your Style",
       "line": "City Collection",
       "tagline": {
@@ -2260,7 +2260,7 @@
       },
       "gallery": [
         {
-          "src": "/images/lifestyle/mood-open-face.jpg",
+          "src": "/images/lifestyle/mood-open-face.webp",
           "kind": "photo"
         },
         {
@@ -2268,7 +2268,7 @@
           "kind": "cutout"
         },
         {
-          "src": "/images/lifestyle/mood-large-size.jpg",
+          "src": "/images/lifestyle/mood-large-size.webp",
           "kind": "photo"
         }
       ]
@@ -2280,7 +2280,7 @@
         "en": "For riders who value handcraft and things that get better with age."
       },
       "product": "tw-786-artisan-stripe",
-      "cover": "/images/lifestyle/workshop-wide.jpg",
+      "cover": "/images/lifestyle/workshop-wide.webp",
       "name": "Workshop Classics",
       "line": "TW-786 Artisan",
       "tagline": {
@@ -2310,7 +2310,7 @@
   "news": [
     {
       "id": "nhan-biet-mu-bao-hiem-chinh-hang",
-      "cover": "/images/lifestyle/mood-open-face.jpg",
+      "cover": "/images/lifestyle/mood-open-face.webp",
       "date": "2026-10-14",
       "helmets": [
         "/images/products/tw-777p/ivory.webp"
@@ -2410,7 +2410,7 @@
     },
     {
       "id": "phoi-do-voi-mu-3-4-di-pho",
-      "cover": "/images/lifestyle/mood-three-quarter.jpg",
+      "cover": "/images/lifestyle/mood-three-quarter.webp",
       "date": "2026-09-10",
       "helmets": [
         "/images/products/tw-786-city/macchiato.webp",
@@ -2511,7 +2511,7 @@
     },
     {
       "id": "checklist-do-phuot-3-ngay",
-      "cover": "/images/lifestyle/mood-full-face.jpg",
+      "cover": "/images/lifestyle/mood-full-face.webp",
       "date": "2026-08-05",
       "helmets": [
         "/images/products/tw-500tx-f/matte-black.webp"
@@ -2546,7 +2546,7 @@
     {
       "id": "ra-mat-tw-500tx-fc-mexican-butcher",
       "featured": true,
-      "cover": "/images/lifestyle/mexican-butcher-wide.jpg",
+      "cover": "/images/lifestyle/mexican-butcher-wide.webp",
       "date": "2026-10-05",
       "helmets": [
         "/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp"
@@ -2581,7 +2581,7 @@
     {
       "id": "tw-786-flying-tigers-tri-an-huyen-thoai",
       "spotlight": true,
-      "cover": "/images/lifestyle/flying-tigers-wide.jpg",
+      "cover": "/images/lifestyle/flying-tigers-wide.webp",
       "date": "2026-09-18",
       "helmets": [
         "/images/products/tw-786-flying-tigers/silver.webp",
@@ -2646,7 +2646,7 @@
     },
     {
       "id": "cach-chon-size-mu-bao-hiem",
-      "cover": "/images/lifestyle/workshop-wide.jpg",
+      "cover": "/images/lifestyle/workshop-wide.webp",
       "date": "2026-08-12",
       "helmets": [
         "/images/products/tw-786-city/macchiato.webp",
@@ -2683,7 +2683,7 @@
     {
       "id": "kinh-nghiem-phuot-xe-may",
       "spotlight": true,
-      "cover": "/images/lifestyle/ride-your-style.jpg",
+      "cover": "/images/lifestyle/ride-your-style.webp",
       "date": "2026-07-25",
       "helmets": [
         "/images/products/tw-863/matte-black-white-stripe.webp",
