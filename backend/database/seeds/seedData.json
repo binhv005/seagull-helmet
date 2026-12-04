@@ -1,0 +1,2722 @@
+{
+  "store": {
+    "name": "SEAGULL HELMETS",
+    "address": "68 Út Tịch, Tân Sơn Nhất, Hồ Chí Minh 700000, Việt Nam",
+    "contactPerson": "Thủy Tiên",
+    "phone": "093 881 05 57",
+    "phoneRaw": "0938810557",
+    "facebook": "https://www.facebook.com/profile.php?id=61592101378322",
+    "zalo": "https://zalo.me/0938810557",
+    "instagram": "",
+    "tiktok": "",
+    "mapLink": "https://maps.app.goo.gl/2x7sm3KHDjkYKf9N8",
+    "mapEmbed": "https://www.google.com/maps?q=68+%C3%9At+T%E1%BB%8Bch,+T%C3%A2n+S%C6%A1n+Nh%E1%BA%A5t,+H%E1%BB%93+Ch%C3%AD+Minh&output=embed",
+    "hours": {
+      "vi": "8:30 – 21:00, Thứ Hai – Chủ Nhật",
+      "en": "8:30 AM – 9:00 PM, Monday – Sunday"
+    }
+  },
+  "categories": [
+    {
+      "id": "full-face",
+      "image": "/images/products/tw-500tx-fc/ivory.webp",
+      "name": {
+        "vi": "Mũ Fullface",
+        "en": "Full Face"
+      }
+    },
+    {
+      "id": "three-quarter",
+      "image": "/images/products/tw-786-artisan-stripe/milk-tea.webp",
+      "name": {
+        "vi": "Mũ 3/4",
+        "en": "3/4 Helmets"
+      }
+    },
+    {
+      "id": "open-face",
+      "image": "/images/products/tw-781m/ivory.webp",
+      "name": {
+        "vi": "Mũ nửa đầu",
+        "en": "Open Face"
+      }
+    },
+    {
+      "id": "kids",
+      "image": "/images/products/tw-780-cartoon/pink-bear.webp",
+      "name": {
+        "vi": "Mũ trẻ em",
+        "en": "Kids"
+      }
+    },
+    {
+      "id": "accessories",
+      "image": "/images/products/accessories/bubble-visor.webp",
+      "name": {
+        "vi": "Phụ kiện",
+        "en": "Accessories"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "tw-500tx-fc-mexican-butcher",
+      "sku": "TW-500TX-FC",
+      "category": "full-face",
+      "price": 2450000,
+      "badge": "new",
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "matte-iron",
+          "image": "/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp",
+          "color": {
+            "vi": "Sắt nhám",
+            "en": "Matte Iron"
+          },
+          "colorFamily": "silver"
+        }
+      ],
+      "name": {
+        "vi": "TW-500TX-FC Mexican Butcher",
+        "en": "TW-500TX-FC Mexican Butcher"
+      },
+      "short": {
+        "vi": "Wild & Free – linh hồn Mexico x văn hoá đường phố Mỹ",
+        "en": "Wild & Free – Mexican soul x American street culture"
+      },
+      "desc": {
+        "vi": "Mẫu fullface mang tinh thần “Wild & Free” với hoạ tiết vẽ tay lấy cảm hứng từ văn hoá chopper Mỹ và nghệ thuật Mexico. Nền sắt nhám làm nổi bật từng nét vẽ, kính chắn gió rộng cho tầm nhìn thoáng – người bạn đồng hành cá tính cho những cung đường dài.",
+        "en": "A full-face helmet with a “Wild & Free” spirit, featuring hand-drawn graphics inspired by American chopper culture and Mexican art. The matte iron base makes every line pop, while the wide visor gives a clear view – a bold companion for long rides."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS cao cấp, chịu va đập tốt",
+          "Kính chắn gió chống trầy, chống tia UV",
+          "Lót mút EPS hấp thụ xung lực",
+          "Lót trong tháo rời, giặt được",
+          "Khóa cài kim loại chắc chắn",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Premium ABS shell with strong impact resistance",
+          "Scratch-resistant, UV-protected visor",
+          "EPS foam liner absorbs impact energy",
+          "Removable, washable inner padding",
+          "Sturdy metal buckle",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-500tx-fc",
+      "sku": "TW-500TX-FC",
+      "category": "full-face",
+      "price": 1950000,
+      "badge": "hot",
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "ivory",
+          "image": "/images/products/tw-500tx-fc/ivory.webp",
+          "color": {
+            "vi": "Trắng ngà",
+            "en": "Ivory"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "midnight-blue",
+          "image": "/images/products/tw-500tx-fc/midnight-blue.webp",
+          "color": {
+            "vi": "Xanh đêm",
+            "en": "Midnight Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "matte-silver",
+          "image": "/images/products/tw-500tx-fc/matte-silver.webp",
+          "color": {
+            "vi": "Bạc nhám",
+            "en": "Matte Silver"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "pink",
+          "image": "/images/products/tw-500tx-fc/pink.webp",
+          "color": {
+            "vi": "Hồng",
+            "en": "Pink"
+          },
+          "colorFamily": "pink"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-500tx-fc/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-500TX-FC Classic",
+        "en": "TW-500TX-FC Classic"
+      },
+      "short": {
+        "vi": "Fullface retro tối giản, 5 màu trơn",
+        "en": "Minimal retro full face in 5 solid colours"
+      },
+      "desc": {
+        "vi": "Dáng fullface retro thập niên 70 với lớp sơn trơn tối giản, mang hơi thở của những chiếc café racer châu Âu. Dễ phối với mọi kiểu trang phục và mọi dòng xe.",
+        "en": "A 70s-style retro full face with a minimal solid finish and the soul of European café racers. Matches any outfit and any bike."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS cao cấp, chịu va đập tốt",
+          "Kính chắn gió chống trầy, chống tia UV",
+          "Lót mút EPS hấp thụ xung lực",
+          "Lót trong tháo rời, giặt được",
+          "Khóa cài kim loại chắc chắn",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Premium ABS shell with strong impact resistance",
+          "Scratch-resistant, UV-protected visor",
+          "EPS foam liner absorbs impact energy",
+          "Removable, washable inner padding",
+          "Sturdy metal buckle",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-500tx-f",
+      "sku": "TW-500TX-F",
+      "category": "full-face",
+      "price": 2050000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "gold",
+          "image": "/images/products/tw-500tx-f/gold.webp",
+          "color": {
+            "vi": "Vàng kim tuyến",
+            "en": "Gold Flake"
+          },
+          "colorFamily": "yellow"
+        },
+        {
+          "id": "red",
+          "image": "/images/products/tw-500tx-f/red.webp",
+          "color": {
+            "vi": "Đỏ kim tuyến",
+            "en": "Red Flake"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "green",
+          "image": "/images/products/tw-500tx-f/green.webp",
+          "color": {
+            "vi": "Xanh lá kim tuyến",
+            "en": "Green Flake"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-500tx-f/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám sọc trắng",
+            "en": "Matte Black Stripe"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-500tx-f/black.webp",
+          "color": {
+            "vi": "Đen bóng sọc trắng",
+            "en": "Gloss Black Stripe"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-500TX-F Racer",
+        "en": "TW-500TX-F Racer"
+      },
+      "short": {
+        "vi": "Sọc đua kim tuyến lấp lánh",
+        "en": "Sparkling metal-flake racing stripe"
+      },
+      "desc": {
+        "vi": "Phối nền đen với dải sọc kim tuyến chạy dọc thân mũ – lấy cảm hứng từ những tay đua cổ điển. Nổi bật dưới ánh nắng lẫn ánh đèn đường.",
+        "en": "A black shell with a metal-flake stripe running front to back – inspired by vintage racers. Eye-catching under both sunlight and street lights."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS cao cấp, chịu va đập tốt",
+          "Kính chắn gió chống trầy, chống tia UV",
+          "Lót mút EPS hấp thụ xung lực",
+          "Lót trong tháo rời, giặt được",
+          "Khóa cài kim loại chắc chắn",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Premium ABS shell with strong impact resistance",
+          "Scratch-resistant, UV-protected visor",
+          "EPS foam liner absorbs impact energy",
+          "Removable, washable inner padding",
+          "Sturdy metal buckle",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-863",
+      "sku": "TW-863",
+      "category": "full-face",
+      "price": 2250000,
+      "badge": "new",
+      "featured": true,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "id": "ivory",
+          "image": "/images/products/tw-863/ivory.webp",
+          "color": {
+            "vi": "Trắng ngà",
+            "en": "Ivory"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "milk-tea",
+          "image": "/images/products/tw-863/milk-tea.webp",
+          "color": {
+            "vi": "Trà sữa",
+            "en": "Milk Tea"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "light-cement",
+          "image": "/images/products/tw-863/light-cement.webp",
+          "color": {
+            "vi": "Xi măng nhạt",
+            "en": "Light Cement"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "light-cement-stripe",
+          "image": "/images/products/tw-863/light-cement-stripe.webp",
+          "color": {
+            "vi": "Xi măng nhạt sọc đen",
+            "en": "Light Cement Black Stripe"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "silver",
+          "image": "/images/products/tw-863/silver.webp",
+          "color": {
+            "vi": "Bạc",
+            "en": "Silver"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "silver-stripe",
+          "image": "/images/products/tw-863/silver-stripe.webp",
+          "color": {
+            "vi": "Bạc sọc đen",
+            "en": "Silver Black Stripe"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "matte-iron-stripe",
+          "image": "/images/products/tw-863/matte-iron-stripe.webp",
+          "color": {
+            "vi": "Xám sắt nhám sọc đen",
+            "en": "Matte Iron Black Stripe"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "matte-black-white-stripe",
+          "image": "/images/products/tw-863/matte-black-white-stripe.webp",
+          "color": {
+            "vi": "Đen nhám sọc trắng",
+            "en": "Matte Black White Stripe"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "matte-black-stripe",
+          "image": "/images/products/tw-863/matte-black-stripe.webp",
+          "color": {
+            "vi": "Đen nhám sọc đen",
+            "en": "Matte Black Black Stripe"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-863 Scrambler",
+        "en": "TW-863 Scrambler"
+      },
+      "short": {
+        "vi": "Phong cách scrambler mạnh mẽ, 9 phối màu",
+        "en": "Rugged scrambler style in 9 colourways"
+      },
+      "desc": {
+        "vi": "Thiết kế cằm vát và khe thông gió đặc trưng của dòng mũ địa hình cổ điển. Phối hoàn hảo với kính goggle cho những chuyến phượt đường đất hay dạo phố cá tính.",
+        "en": "The angled chin bar and vents of classic dirt-bike helmets. Pairs perfectly with goggles for off-road trips or a bold city look."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS cao cấp, chịu va đập tốt",
+          "Kính chắn gió chống trầy, chống tia UV",
+          "Lót mút EPS hấp thụ xung lực",
+          "Lót trong tháo rời, giặt được",
+          "Khóa cài kim loại chắc chắn",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Premium ABS shell with strong impact resistance",
+          "Scratch-resistant, UV-protected visor",
+          "EPS foam liner absorbs impact energy",
+          "Removable, washable inner padding",
+          "Sturdy metal buckle",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-786-flying-tigers",
+      "sku": "TW-786",
+      "category": "three-quarter",
+      "price": 1650000,
+      "badge": "hot",
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "cream",
+          "image": "/images/products/tw-786-flying-tigers/cream.webp",
+          "color": {
+            "vi": "Kem",
+            "en": "Cream"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "olive",
+          "image": "/images/products/tw-786-flying-tigers/olive.webp",
+          "color": {
+            "vi": "Xanh rêu",
+            "en": "Olive"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "silver",
+          "image": "/images/products/tw-786-flying-tigers/silver.webp",
+          "color": {
+            "vi": "Bạc",
+            "en": "Silver"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "sky-guardians",
+          "image": "/images/products/tw-786-flying-tigers/sky-guardians.webp",
+          "color": {
+            "vi": "Sky Guardians – Xanh rêu",
+            "en": "Sky Guardians – Olive"
+          },
+          "colorFamily": "green"
+        }
+      ],
+      "name": {
+        "vi": "TW-786 Flying Tigers",
+        "en": "TW-786 Flying Tigers"
+      },
+      "short": {
+        "vi": "Tri ân huyền thoại – Ride with Legend",
+        "en": "A tribute to legends – Ride with Legend"
+      },
+      "desc": {
+        "vi": "Lấy cảm hứng từ phi đội Flying Tigers huyền thoại, TW-786 mang hoạ tiết hổ có cánh và ngôi sao cổ điển trên ba tông màu kem, xanh rêu và bạc. Phiên bản Sky Guardians khắc hoạ chiếc tiêm kích cổ điển. Dáng 3/4 nhẹ và thoáng – hoàn hảo cho dạo phố hay phượt cuối tuần.",
+        "en": "Inspired by the legendary Flying Tigers squadron, the TW-786 features the winged tiger and classic star in cream, olive and silver. The Sky Guardians edition depicts a vintage fighter plane. A light, airy 3/4 shape – perfect for city cruising or weekend trips."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-786-wind-rider",
+      "sku": "TW-786",
+      "category": "three-quarter",
+      "price": 1650000,
+      "badge": "new",
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "vanilla",
+          "image": "/images/products/tw-786-wind-rider/vanilla.webp",
+          "color": {
+            "vi": "Trắng vani",
+            "en": "Vanilla"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "magenta",
+          "image": "/images/products/tw-786-wind-rider/magenta.webp",
+          "color": {
+            "vi": "Đỏ sen",
+            "en": "Magenta"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "basil-green",
+          "image": "/images/products/tw-786-wind-rider/basil-green.webp",
+          "color": {
+            "vi": "Xanh húng quế",
+            "en": "Basil Green"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "mustard",
+          "image": "/images/products/tw-786-wind-rider/mustard.webp",
+          "color": {
+            "vi": "Vàng mù tạt",
+            "en": "Mustard"
+          },
+          "colorFamily": "yellow"
+        }
+      ],
+      "name": {
+        "vi": "TW-786 Wind Rider",
+        "en": "TW-786 Wind Rider"
+      },
+      "short": {
+        "vi": "Chú sói đuổi gió – tự do trên mọi cung đường",
+        "en": "The wolf that chases the wind"
+      },
+      "desc": {
+        "vi": "Phiên bản “Wind Rider” với hoạ tiết chú sói nhỏ cưỡi xe đầy tinh nghịch. Bốn tông màu pastel trẻ trung dành cho những tâm hồn tự do, thích lang thang và khám phá.",
+        "en": "The “Wind Rider” edition features a playful little wolf on a motorbike. Four youthful colours for free spirits who love to wander and explore."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-786-artisan-stripe",
+      "sku": "TW-786",
+      "category": "three-quarter",
+      "price": 1450000,
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "milk-tea",
+          "image": "/images/products/tw-786-artisan-stripe/milk-tea.webp",
+          "color": {
+            "vi": "Trà sữa",
+            "en": "Milk Tea"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "cocoa-red",
+          "image": "/images/products/tw-786-artisan-stripe/cocoa-red.webp",
+          "color": {
+            "vi": "Đỏ cacao",
+            "en": "Cocoa Red"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "lapis",
+          "image": "/images/products/tw-786-artisan-stripe/lapis.webp",
+          "color": {
+            "vi": "Xanh thiên thanh",
+            "en": "Lapis Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "macchiato",
+          "image": "/images/products/tw-786-artisan-stripe/macchiato.webp",
+          "color": {
+            "vi": "Macchiato",
+            "en": "Macchiato"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "white",
+          "image": "/images/products/tw-786-artisan-stripe/white.webp",
+          "color": {
+            "vi": "Trắng",
+            "en": "White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "matte-grey",
+          "image": "/images/products/tw-786-artisan-stripe/matte-grey.webp",
+          "color": {
+            "vi": "Xám nhám",
+            "en": "Matte Grey"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-786-artisan-stripe/black.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-786 Artisan Pinstripe",
+        "en": "TW-786 Artisan Pinstripe"
+      },
+      "short": {
+        "vi": "Chỉ vàng đồng, viền da nâu cổ điển",
+        "en": "Gold pinstripe, classic tan leather trim"
+      },
+      "desc": {
+        "vi": "Đường chỉ vàng đồng chạy quanh thân mũ kết hợp viền da nâu khâu tay – đậm chất thủ công châu Âu. Bảy tông màu trầm ấm dễ phối với xe cổ.",
+        "en": "A gold pinstripe circling the shell with hand-stitched tan leather trim – true European craftsmanship. Seven warm colours that suit any classic bike."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-786-artisan",
+      "sku": "TW-786",
+      "category": "three-quarter",
+      "price": 1350000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "silver",
+          "image": "/images/products/tw-786-artisan/silver.webp",
+          "color": {
+            "vi": "Bạc",
+            "en": "Silver"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "midnight-blue",
+          "image": "/images/products/tw-786-artisan/midnight-blue.webp",
+          "color": {
+            "vi": "Xanh đêm",
+            "en": "Midnight Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-786-artisan/black.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "ultimate-matte-black",
+          "image": "/images/products/tw-786-artisan/ultimate-matte-black.webp",
+          "color": {
+            "vi": "Ultimate – Đen nhám",
+            "en": "Ultimate – Matte Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-786 Artisan",
+        "en": "TW-786 Artisan"
+      },
+      "short": {
+        "vi": "Màu trơn sang trọng, viền da nâu",
+        "en": "Elegant solid colours with tan trim"
+      },
+      "desc": {
+        "vi": "Phiên bản trơn của dòng Artisan với viền da nâu và chi tiết đinh tán kim loại. Bản Ultimate đen nhám dành cho người yêu sự tối giản tuyệt đối.",
+        "en": "The solid-colour Artisan with tan leather trim and metal rivets. The Ultimate matte black edition is for true minimalists."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-786-city",
+      "sku": "TW-786",
+      "category": "three-quarter",
+      "price": 1250000,
+      "badge": "hot",
+      "featured": true,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "id": "basil-green",
+          "image": "/images/products/tw-786-city/basil-green.webp",
+          "color": {
+            "vi": "Xanh húng quế",
+            "en": "Basil Green"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "cocoa-red",
+          "image": "/images/products/tw-786-city/cocoa-red.webp",
+          "color": {
+            "vi": "Đỏ cacao",
+            "en": "Cocoa Red"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "macchiato",
+          "image": "/images/products/tw-786-city/macchiato.webp",
+          "color": {
+            "vi": "Macchiato",
+            "en": "Macchiato"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "turquoise",
+          "image": "/images/products/tw-786-city/turquoise.webp",
+          "color": {
+            "vi": "Xanh ngọc",
+            "en": "Turquoise"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "silver",
+          "image": "/images/products/tw-786-city/silver.webp",
+          "color": {
+            "vi": "Bạc",
+            "en": "Silver"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "matte-cocoa-red",
+          "image": "/images/products/tw-786-city/matte-cocoa-red.webp",
+          "color": {
+            "vi": "Đỏ cacao nhám",
+            "en": "Matte Cocoa Red"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "matte-earth-yellow",
+          "image": "/images/products/tw-786-city/matte-earth-yellow.webp",
+          "color": {
+            "vi": "Vàng đất nhám",
+            "en": "Matte Earth Yellow"
+          },
+          "colorFamily": "yellow"
+        },
+        {
+          "id": "matte-sand",
+          "image": "/images/products/tw-786-city/matte-sand.webp",
+          "color": {
+            "vi": "Nâu cát nhám",
+            "en": "Matte Sand"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "matte-basil-green",
+          "image": "/images/products/tw-786-city/matte-basil-green.webp",
+          "color": {
+            "vi": "Xanh húng quế nhám",
+            "en": "Matte Basil Green"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-786-city/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-786 City Roam",
+        "en": "TW-786 City Roam"
+      },
+      "short": {
+        "vi": "10 màu bóng & nhám cho người đi phố",
+        "en": "10 gloss & matte colours for city riders"
+      },
+      "desc": {
+        "vi": "Dòng 3/4 cổ điển bán chạy nhất với 10 lựa chọn màu bóng và nhám. Gọn nhẹ, thoáng mát, phù hợp đi lại hằng ngày mà vẫn đậm chất vintage.",
+        "en": "Our best-selling classic 3/4 helmet in 10 gloss and matte colours. Light and airy for daily rides with a true vintage look."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-777p",
+      "sku": "TW-777P",
+      "category": "three-quarter",
+      "price": 1550000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "ivory",
+          "image": "/images/products/tw-777p/ivory.webp",
+          "color": {
+            "vi": "Trắng ngà",
+            "en": "Ivory"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-777p/black.webp",
+          "color": {
+            "vi": "Đen bóng",
+            "en": "Gloss Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "iron-grey",
+          "image": "/images/products/tw-777p/iron-grey.webp",
+          "color": {
+            "vi": "Xám sắt",
+            "en": "Iron Grey"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-777p/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-777P Retro Visor",
+        "en": "TW-777P Retro Visor"
+      },
+      "short": {
+        "vi": "Mũ 3/4 kèm kính khói, chỉ vàng tinh tế",
+        "en": "3/4 helmet with smoke visor and gold pinstripe"
+      },
+      "desc": {
+        "vi": "Dáng 3/4 cổ điển tích hợp kính chắn gió khói và đường chỉ vàng đồng tinh tế. Tiện lợi cho việc đi lại hằng ngày mà vẫn giữ nét sang trọng.",
+        "en": "A classic 3/4 shape with a built-in smoke visor and refined gold pinstripe. Practical for daily rides while staying elegant."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS sơn tĩnh điện bền màu",
+          "Viền da PU khâu tay cổ điển",
+          "Lót mút EPS êm ái, thoáng khí",
+          "Lót trong tháo rời, giặt được",
+          "Có nút bấm gắn kính bong bóng",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "ABS shell with long-lasting powder-coated paint",
+          "Classic hand-stitched PU leather trim",
+          "Comfortable, breathable EPS liner",
+          "Removable, washable inner padding",
+          "Snap buttons for bubble visor",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-980",
+      "sku": "TW-980",
+      "category": "three-quarter",
+      "price": 1350000,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "id": "flame-midnight-blue",
+          "image": "/images/products/tw-980/flame-midnight-blue.webp",
+          "color": {
+            "vi": "Lửa xanh đêm",
+            "en": "Flame Midnight Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "silver-flame-black",
+          "image": "/images/products/tw-980/silver-flame-black.webp",
+          "color": {
+            "vi": "Lửa bạc nền đen",
+            "en": "Silver Flame Black"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "silver-flame-grey",
+          "image": "/images/products/tw-980/silver-flame-grey.webp",
+          "color": {
+            "vi": "Lửa bạc nền xám",
+            "en": "Silver Flame Grey"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "white",
+          "image": "/images/products/tw-980/white.webp",
+          "color": {
+            "vi": "Trắng",
+            "en": "White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-980/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-980/black.webp",
+          "color": {
+            "vi": "Đen bóng",
+            "en": "Gloss Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-980 65-66",
+        "en": "TW-980 65-66"
+      },
+      "short": {
+        "vi": "Hoạ tiết lửa hot-rod thập niên 60",
+        "en": "60s hot-rod flame graphics"
+      },
+      "desc": {
+        "vi": "Lấy cảm hứng từ văn hoá hot-rod Mỹ thập niên 60 với hoạ tiết ngọn lửa nổi bật, kèm kính chắn gió dài và lưỡi trai nhỏ. Có cả phiên bản trơn cho người thích tối giản.",
+        "en": "Inspired by 60s American hot-rod culture with bold flame graphics, a long visor and a small peak. Solid versions are available for minimalists."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS chịu lực, khí động học",
+          "Kính chắn gió dài chống tia UV",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Aerodynamic impact-resistant ABS shell",
+          "Long UV-protected visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tesla",
+      "sku": "TESLA",
+      "category": "three-quarter",
+      "price": 1250000,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "id": "red-black",
+          "image": "/images/products/tesla/red-black.webp",
+          "color": {
+            "vi": "Đỏ đen",
+            "en": "Red Black"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "matte-black-pink",
+          "image": "/images/products/tesla/matte-black-pink.webp",
+          "color": {
+            "vi": "Đen nhám hồng",
+            "en": "Matte Black Pink"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "matte-black-yellow",
+          "image": "/images/products/tesla/matte-black-yellow.webp",
+          "color": {
+            "vi": "Đen nhám vàng neon",
+            "en": "Matte Black Neon Yellow"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "white",
+          "image": "/images/products/tesla/white.webp",
+          "color": {
+            "vi": "Trắng",
+            "en": "White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tesla/black.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TESLA Sport",
+        "en": "TESLA Sport"
+      },
+      "short": {
+        "vi": "Mũ 3/4 thể thao, kính dài",
+        "en": "Sporty 3/4 helmet with long visor"
+      },
+      "desc": {
+        "vi": "Thiết kế khí động học với tem thể thao năng động và kính chắn gió dài. Lựa chọn hiện đại cho xe tay ga và xe côn tay.",
+        "en": "An aerodynamic design with dynamic sport graphics and a long visor. A modern choice for scooters and manual bikes."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS chịu lực, khí động học",
+          "Kính chắn gió dài chống tia UV",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Aerodynamic impact-resistant ABS shell",
+          "Long UV-protected visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "astro",
+      "sku": "ASTRO",
+      "category": "three-quarter",
+      "price": 1150000,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "id": "white",
+          "image": "/images/products/astro/white.webp",
+          "color": {
+            "vi": "Trắng",
+            "en": "White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/astro/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "ASTRO",
+        "en": "ASTRO"
+      },
+      "short": {
+        "vi": "Thiết kế hiện đại, tối giản",
+        "en": "Modern, minimal design"
+      },
+      "desc": {
+        "vi": "Đường nét hiện đại với khe thông gió và kính chắn gió dài, hai màu cơ bản dễ phối đồ.",
+        "en": "Modern lines with air vents and a long visor, in two easy-to-match basic colours."
+      },
+      "specs": {
+        "vi": [
+          "Vỏ ABS chịu lực, khí động học",
+          "Kính chắn gió dài chống tia UV",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Aerodynamic impact-resistant ABS shell",
+          "Long UV-protected visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781l",
+      "sku": "TW-781L",
+      "category": "three-quarter",
+      "price": 890000,
+      "sizes": [
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "variants": [
+        {
+          "id": "deep-silver-blue",
+          "image": "/images/products/tw-781l/deep-silver-blue.webp",
+          "color": {
+            "vi": "Xanh bạc đậm",
+            "en": "Deep Silver Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-781l/black.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-781L Big Size",
+        "en": "TW-781L Big Size"
+      },
+      "short": {
+        "vi": "Size lớn dành cho vòng đầu từ 61 cm",
+        "en": "Large size for heads from 61 cm"
+      },
+      "desc": {
+        "vi": "Phiên bản size lớn của dòng TW-781, dành riêng cho những người có vòng đầu từ 61 cm trở lên. Thoải mái mà vẫn ôm vừa vặn, an toàn.",
+        "en": "The large-size version of the TW-781 line, made for heads 61 cm and up. Comfortable yet snug and safe."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781m-leather",
+      "sku": "TW-781M",
+      "category": "open-face",
+      "price": 950000,
+      "badge": "hot",
+      "featured": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "milk-tea",
+          "image": "/images/products/tw-781m-leather/milk-tea.webp",
+          "color": {
+            "vi": "Trà sữa",
+            "en": "Milk Tea"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "midnight-blue",
+          "image": "/images/products/tw-781m-leather/midnight-blue.webp",
+          "color": {
+            "vi": "Xanh đêm",
+            "en": "Midnight Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "ivory-black",
+          "image": "/images/products/tw-781m-leather/ivory-black.webp",
+          "color": {
+            "vi": "Trắng ngà, viền đen",
+            "en": "Ivory, Black Trim"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-781m-leather/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "matte-black-black",
+          "image": "/images/products/tw-781m-leather/matte-black-black.webp",
+          "color": {
+            "vi": "Đen nhám, viền đen",
+            "en": "Matte Black, Black Trim"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-781M Leather",
+        "en": "TW-781M Leather"
+      },
+      "short": {
+        "vi": "Ốp tai da khâu tay cổ điển",
+        "en": "Classic hand-stitched leather ear flaps"
+      },
+      "desc": {
+        "vi": "Mũ nửa đầu với ốp tai và lót bằng da PU khâu tay, kính chắn gió lật tiện lợi. Phong cách vintage nhẹ nhàng cho người đi phố.",
+        "en": "An open-face helmet with hand-stitched PU leather ear flaps and liner, plus a handy flip visor. Gentle vintage style for city riders."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781m",
+      "sku": "TW-781M",
+      "category": "open-face",
+      "price": 790000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "ivory",
+          "image": "/images/products/tw-781m/ivory.webp",
+          "color": {
+            "vi": "Trắng ngà",
+            "en": "Ivory"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "macchiato",
+          "image": "/images/products/tw-781m/macchiato.webp",
+          "color": {
+            "vi": "Macchiato",
+            "en": "Macchiato"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "light-cement",
+          "image": "/images/products/tw-781m/light-cement.webp",
+          "color": {
+            "vi": "Xi măng nhạt",
+            "en": "Light Cement"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "rose",
+          "image": "/images/products/tw-781m/rose.webp",
+          "color": {
+            "vi": "Hồng đậu",
+            "en": "Rose"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "army-green",
+          "image": "/images/products/tw-781m/army-green.webp",
+          "color": {
+            "vi": "Xanh quân đội",
+            "en": "Army Green"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "matte-rose",
+          "image": "/images/products/tw-781m/matte-rose.webp",
+          "color": {
+            "vi": "Hồng đậu nhám",
+            "en": "Matte Rose"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "matte-army-green",
+          "image": "/images/products/tw-781m/matte-army-green.webp",
+          "color": {
+            "vi": "Xanh quân đội nhám",
+            "en": "Matte Army Green"
+          },
+          "colorFamily": "green"
+        },
+        {
+          "id": "light-sand",
+          "image": "/images/products/tw-781m/light-sand.webp",
+          "color": {
+            "vi": "Nâu cát nhạt",
+            "en": "Light Sand"
+          },
+          "colorFamily": "brown"
+        }
+      ],
+      "name": {
+        "vi": "TW-781M City",
+        "en": "TW-781M City"
+      },
+      "short": {
+        "vi": "Mũ nửa đầu gọn nhẹ, 8 màu",
+        "en": "Lightweight open face in 8 colours"
+      },
+      "desc": {
+        "vi": "Mẫu nửa đầu cơ bản, gọn nhẹ với kính chắn gió lật. Tám tông màu pastel và trung tính phù hợp mọi phong cách.",
+        "en": "A lightweight everyday open-face helmet with a flip visor. Eight pastel and neutral colours to suit any style."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781-stripe",
+      "sku": "TW-781",
+      "category": "open-face",
+      "price": 850000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "blue-white",
+          "image": "/images/products/tw-781-stripe/blue-white.webp",
+          "color": {
+            "vi": "Xanh sọc trắng",
+            "en": "Blue, White Stripe"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "yellow-white",
+          "image": "/images/products/tw-781-stripe/yellow-white.webp",
+          "color": {
+            "vi": "Vàng sọc trắng",
+            "en": "Yellow, White Stripe"
+          },
+          "colorFamily": "yellow"
+        },
+        {
+          "id": "black-white",
+          "image": "/images/products/tw-781-stripe/black-white.webp",
+          "color": {
+            "vi": "Đen sọc trắng",
+            "en": "Black, White Stripe"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "silver-black",
+          "image": "/images/products/tw-781-stripe/silver-black.webp",
+          "color": {
+            "vi": "Bạc xám sọc đen",
+            "en": "Silver Grey, Black Stripe"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-781-stripe/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám sọc đen",
+            "en": "Matte Black, Black Stripe"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-781 Stripe",
+        "en": "TW-781 Stripe"
+      },
+      "short": {
+        "vi": "Sọc đôi thể thao cổ điển",
+        "en": "Classic double sport stripe"
+      },
+      "desc": {
+        "vi": "Hai sọc chạy dọc thân mũ – kiểu dáng thể thao cổ điển, hợp với xe tay ga lẫn xe côn.",
+        "en": "Twin stripes running over the shell – classic sporty style for scooters and manual bikes alike."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781-italia",
+      "sku": "TW-781",
+      "category": "open-face",
+      "price": 890000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "bright-grey",
+          "image": "/images/products/tw-781-italia/bright-grey.webp",
+          "color": {
+            "vi": "Xám sáng",
+            "en": "Bright Grey"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-781-italia/black.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-781 Italia",
+        "en": "TW-781 Italia"
+      },
+      "short": {
+        "vi": "Sọc ba màu cờ Ý",
+        "en": "Italian tricolour stripe"
+      },
+      "desc": {
+        "vi": "Dải sọc xanh – trắng – đỏ lấy cảm hứng từ những chiếc Vespa nước Ý, trên nền xám sáng hoặc đen.",
+        "en": "A green-white-red stripe inspired by Italian Vespas, on bright grey or black."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781m-glitter",
+      "sku": "TW-781M",
+      "category": "open-face",
+      "price": 890000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "light-blue",
+          "image": "/images/products/tw-781m-glitter/light-blue.webp",
+          "color": {
+            "vi": "Xanh nhũ",
+            "en": "Light Blue Glitter"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-781m-glitter/black.webp",
+          "color": {
+            "vi": "Đen nhũ",
+            "en": "Black Glitter"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-781M Glitter",
+        "en": "TW-781M Glitter"
+      },
+      "short": {
+        "vi": "Sơn nhũ kim tuyến lấp lánh",
+        "en": "Sparkling glitter paint"
+      },
+      "desc": {
+        "vi": "Lớp sơn nhũ kim tuyến lấp lánh dưới nắng, kết hợp lót da nâu – dành cho những ai yêu thích sự nổi bật.",
+        "en": "Glitter paint that sparkles in the sun, paired with a tan leather liner – for those who love to shine."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-107",
+      "sku": "TW-107",
+      "category": "open-face",
+      "price": 850000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "id": "italia",
+          "image": "/images/products/tw-107/italia.webp",
+          "color": {
+            "vi": "Italia",
+            "en": "Italia"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "matte-pastel-blue",
+          "image": "/images/products/tw-107/matte-pastel-blue.webp",
+          "color": {
+            "vi": "Xanh pastel nhám",
+            "en": "Matte Pastel Blue"
+          },
+          "colorFamily": "blue"
+        }
+      ],
+      "name": {
+        "vi": "TW-107 Vespa",
+        "en": "TW-107 Vespa"
+      },
+      "short": {
+        "vi": "Mũ tai tròn phong cách Ý",
+        "en": "Italian-style helmet with round ear covers"
+      },
+      "desc": {
+        "vi": "Thiết kế tai tròn đặc trưng cùng khe thông gió phía trước, mang phong cách xe tay ga Ý những năm 60.",
+        "en": "Signature round ear covers and front vents in the style of 60s Italian scooters."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-781m-cartoon",
+      "sku": "TW-781M",
+      "category": "open-face",
+      "price": 850000,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "id": "milk-tea-cat",
+          "image": "/images/products/tw-781m-cartoon/milk-tea-cat.webp",
+          "color": {
+            "vi": "Mèo – Trà sữa",
+            "en": "Cat – Milk Tea"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "red-cat",
+          "image": "/images/products/tw-781m-cartoon/red-cat.webp",
+          "color": {
+            "vi": "Mèo – Đỏ",
+            "en": "Cat – Red"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "white-bear",
+          "image": "/images/products/tw-781m-cartoon/white-bear.webp",
+          "color": {
+            "vi": "Gấu – Trắng",
+            "en": "Bear – White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "midnight-bear",
+          "image": "/images/products/tw-781m-cartoon/midnight-bear.webp",
+          "color": {
+            "vi": "Gấu – Xanh đêm",
+            "en": "Bear – Midnight Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "yellow-dino",
+          "image": "/images/products/tw-781m-cartoon/yellow-dino.webp",
+          "color": {
+            "vi": "Khủng long – Vàng",
+            "en": "Dino – Yellow"
+          },
+          "colorFamily": "yellow"
+        }
+      ],
+      "name": {
+        "vi": "TW-781M Cartoon",
+        "en": "TW-781M Cartoon"
+      },
+      "short": {
+        "vi": "Hoạ tiết mèo, gấu, khủng long đáng yêu",
+        "en": "Cute cat, bear and dino graphics"
+      },
+      "desc": {
+        "vi": "Hoạ tiết mèo ôm bạn nhỏ, gấu phi hành gia và khủng long tinh nghịch – món quà dễ thương cho người thương.",
+        "en": "A cat hugging a friend, an astronaut bear and playful dinos – a lovely gift for someone special."
+      },
+      "specs": {
+        "vi": [
+          "Thiết kế gọn nhẹ, phù hợp đi phố",
+          "Kính chắn gió lật lên xuống tiện lợi",
+          "Lót mút EPS êm, thoáng khí",
+          "Quai cài nhanh, dễ điều chỉnh",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact and lightweight for city rides",
+          "Convenient flip-up visor",
+          "Soft, breathable EPS liner",
+          "Quick-release, adjustable strap",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-780-cartoon",
+      "sku": "TW-780",
+      "category": "kids",
+      "price": 650000,
+      "badge": "new",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "variants": [
+        {
+          "id": "pink-bear",
+          "image": "/images/products/tw-780-cartoon/pink-bear.webp",
+          "color": {
+            "vi": "Gấu – Hồng",
+            "en": "Bear – Pink"
+          },
+          "colorFamily": "pink"
+        },
+        {
+          "id": "white-bear",
+          "image": "/images/products/tw-780-cartoon/white-bear.webp",
+          "color": {
+            "vi": "Gấu – Trắng",
+            "en": "Bear – White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "lavender-bear",
+          "image": "/images/products/tw-780-cartoon/lavender-bear.webp",
+          "color": {
+            "vi": "Gấu – Tím nhạt",
+            "en": "Bear – Lavender"
+          },
+          "colorFamily": "pink"
+        },
+        {
+          "id": "matte-cement-bear",
+          "image": "/images/products/tw-780-cartoon/matte-cement-bear.webp",
+          "color": {
+            "vi": "Gấu – Xi măng nhám",
+            "en": "Bear – Matte Cement"
+          },
+          "colorFamily": "silver"
+        },
+        {
+          "id": "black-bear",
+          "image": "/images/products/tw-780-cartoon/black-bear.webp",
+          "color": {
+            "vi": "Gấu – Đen",
+            "en": "Bear – Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "milk-tea-cat",
+          "image": "/images/products/tw-780-cartoon/milk-tea-cat.webp",
+          "color": {
+            "vi": "Mèo – Trà sữa",
+            "en": "Cat – Milk Tea"
+          },
+          "colorFamily": "brown"
+        },
+        {
+          "id": "baby-blue-cat",
+          "image": "/images/products/tw-780-cartoon/baby-blue-cat.webp",
+          "color": {
+            "vi": "Mèo – Xanh pastel",
+            "en": "Cat – Baby Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "red-cat",
+          "image": "/images/products/tw-780-cartoon/red-cat.webp",
+          "color": {
+            "vi": "Mèo – Đỏ",
+            "en": "Cat – Red"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "white-dino",
+          "image": "/images/products/tw-780-cartoon/white-dino.webp",
+          "color": {
+            "vi": "Khủng long – Trắng",
+            "en": "Dino – White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "baby-blue-dino",
+          "image": "/images/products/tw-780-cartoon/baby-blue-dino.webp",
+          "color": {
+            "vi": "Khủng long – Xanh pastel",
+            "en": "Dino – Baby Blue"
+          },
+          "colorFamily": "blue"
+        },
+        {
+          "id": "yellow-dino",
+          "image": "/images/products/tw-780-cartoon/yellow-dino.webp",
+          "color": {
+            "vi": "Khủng long – Vàng",
+            "en": "Dino – Yellow"
+          },
+          "colorFamily": "yellow"
+        },
+        {
+          "id": "black-dino",
+          "image": "/images/products/tw-780-cartoon/black-dino.webp",
+          "color": {
+            "vi": "Khủng long – Đen",
+            "en": "Dino – Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-780 Kids Cartoon",
+        "en": "TW-780 Kids Cartoon"
+      },
+      "short": {
+        "vi": "12 mẫu hoạ tiết cho bé",
+        "en": "12 fun designs for kids"
+      },
+      "desc": {
+        "vi": "Mũ bảo hiểm trẻ em với 12 hoạ tiết gấu phi hành gia, mèo và khủng long đáng yêu. Nhẹ, êm và có kính chắn gió bảo vệ mắt bé.",
+        "en": "A kids’ helmet in 12 designs with astronaut bears, cats and dinos. Light, comfy and with a visor to protect little eyes."
+      },
+      "specs": {
+        "vi": [
+          "Kích thước nhỏ gọn cho bé 3–10 tuổi",
+          "Vỏ ABS nhẹ, giảm áp lực lên cổ",
+          "Lót mút EPS êm, thoáng khí",
+          "Kính chắn gió bảo vệ mắt khỏi bụi",
+          "Quai cài nhanh có đệm cằm mềm",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact size for kids aged 3–10",
+          "Lightweight ABS shell, easy on the neck",
+          "Soft, breathable EPS liner",
+          "Visor protects eyes from dust",
+          "Quick-release strap with soft chin pad",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "tw-780",
+      "sku": "TW-780",
+      "category": "kids",
+      "price": 550000,
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "variants": [
+        {
+          "id": "cream",
+          "image": "/images/products/tw-780/cream.webp",
+          "color": {
+            "vi": "Kem",
+            "en": "Cream"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "white",
+          "image": "/images/products/tw-780/white.webp",
+          "color": {
+            "vi": "Trắng",
+            "en": "White"
+          },
+          "colorFamily": "white"
+        },
+        {
+          "id": "red-bean",
+          "image": "/images/products/tw-780/red-bean.webp",
+          "color": {
+            "vi": "Đỏ đậu",
+            "en": "Red Bean"
+          },
+          "colorFamily": "red"
+        },
+        {
+          "id": "matte-black",
+          "image": "/images/products/tw-780/matte-black.webp",
+          "color": {
+            "vi": "Đen nhám",
+            "en": "Matte Black"
+          },
+          "colorFamily": "black"
+        },
+        {
+          "id": "black",
+          "image": "/images/products/tw-780/black.webp",
+          "color": {
+            "vi": "Đen bóng",
+            "en": "Gloss Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "TW-780 Kids",
+        "en": "TW-780 Kids"
+      },
+      "short": {
+        "vi": "Mũ trẻ em màu trơn, lót da nâu",
+        "en": "Solid-colour kids helmet with tan liner"
+      },
+      "desc": {
+        "vi": "Phiên bản màu trơn của dòng mũ trẻ em TW-780, lót da nâu cổ điển giống mũ của bố mẹ.",
+        "en": "The solid-colour TW-780 kids helmet with a classic tan liner – just like mum’s and dad’s."
+      },
+      "specs": {
+        "vi": [
+          "Kích thước nhỏ gọn cho bé 3–10 tuổi",
+          "Vỏ ABS nhẹ, giảm áp lực lên cổ",
+          "Lót mút EPS êm, thoáng khí",
+          "Kính chắn gió bảo vệ mắt khỏi bụi",
+          "Quai cài nhanh có đệm cằm mềm",
+          "Đạt chuẩn chất lượng CR/QCVN"
+        ],
+        "en": [
+          "Compact size for kids aged 3–10",
+          "Lightweight ABS shell, easy on the neck",
+          "Soft, breathable EPS liner",
+          "Visor protects eyes from dust",
+          "Quick-release strap with soft chin pad",
+          "Meets CR/QCVN quality standards"
+        ]
+      }
+    },
+    {
+      "id": "bubble-visor",
+      "sku": "SG-A01",
+      "category": "accessories",
+      "price": 290000,
+      "badge": "hot",
+      "sizes": [],
+      "variants": [
+        {
+          "id": "bubble-visor",
+          "image": "/images/products/accessories/bubble-visor.webp",
+          "color": {
+            "vi": "Khói",
+            "en": "Smoke"
+          },
+          "colorFamily": "silver"
+        }
+      ],
+      "name": {
+        "vi": "Kính bong bóng (Bubble Visor)",
+        "en": "Bubble Visor"
+      },
+      "short": {
+        "vi": "Phụ kiện kinh điển cho mũ 3/4",
+        "en": "The classic add-on for 3/4 helmets"
+      },
+      "desc": {
+        "vi": "Kính bong bóng màu khói, gắn bằng nút bấm 3 điểm, lật lên xuống linh hoạt. Tương thích với các dòng mũ 3/4 như TW-786 và TW-777P.",
+        "en": "Smoke-tinted bubble visor with 3-snap mounting and flip-up design. Compatible with 3/4 helmets such as the TW-786 and TW-777P."
+      },
+      "specs": {
+        "vi": [
+          "Chất liệu polycarbonate chống va đập",
+          "Màu khói chống chói",
+          "Gắn 3 nút bấm tiêu chuẩn",
+          "Lật lên xuống linh hoạt"
+        ],
+        "en": [
+          "Impact-resistant polycarbonate",
+          "Anti-glare smoke tint",
+          "Standard 3-snap mount",
+          "Flip-up design"
+        ]
+      }
+    },
+    {
+      "id": "helmet-stand",
+      "sku": "SG-A02",
+      "category": "accessories",
+      "price": 150000,
+      "sizes": [],
+      "variants": [
+        {
+          "id": "helmet-stand",
+          "image": "/images/products/accessories/helmet-stand.webp",
+          "color": {
+            "vi": "Đen",
+            "en": "Black"
+          },
+          "colorFamily": "black"
+        }
+      ],
+      "name": {
+        "vi": "Đế kê mũ bảo hiểm",
+        "en": "Helmet Stand Ring"
+      },
+      "short": {
+        "vi": "Giữ mũ đứng vững, không trầy xước",
+        "en": "Keeps your helmet upright and scratch-free"
+      },
+      "desc": {
+        "vi": "Đế cao su mềm giúp đặt mũ bảo hiểm cố định trên bàn, tránh lăn và trầy xước lớp sơn.",
+        "en": "A soft rubber ring that keeps your helmet steady on any surface, preventing rolling and paint scratches."
+      },
+      "specs": {
+        "vi": [
+          "Cao su mềm, chống trượt",
+          "Phù hợp mọi loại mũ",
+          "Nhỏ gọn, dễ mang theo"
+        ],
+        "en": [
+          "Soft, non-slip rubber",
+          "Fits all helmet types",
+          "Compact and portable"
+        ]
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "ride-with-legend",
+      "forWho": {
+        "vi": "Dành cho người mê lịch sử hàng không, thích vẻ hoài cổ và muốn chiếc mũ 3/4 có câu chuyện riêng.",
+        "en": "For lovers of aviation history and vintage style who want a 3/4 helmet with a story."
+      },
+      "product": "tw-786-flying-tigers",
+      "cover": "/images/lifestyle/flying-tigers-wide.jpg",
+      "name": "Ride with Legend",
+      "line": "TW-786 Flying Tigers",
+      "tagline": {
+        "vi": "Tri ân huyền thoại, tự do bay cao",
+        "en": "Honouring a legend, riding free"
+      },
+      "story": {
+        "vi": "Hổ có cánh, ngôi sao cổ điển và những vết sơn nứt như dấu thời gian – bộ sưu tập tái hiện tinh thần của phi đội Flying Tigers trên dáng mũ 3/4 thanh lịch.",
+        "en": "Winged tigers, classic stars and crackle paint like the marks of time – the collection revives the Flying Tigers spirit on an elegant 3/4 shell."
+      },
+      "gallery": [
+        {
+          "src": "/images/lifestyle/flying-tigers-table.jpg",
+          "kind": "photo"
+        },
+        {
+          "src": "/images/products/tw-786-flying-tigers/sky-guardians.webp",
+          "kind": "cutout"
+        },
+        {
+          "src": "/images/lifestyle/mood-three-quarter.jpg",
+          "kind": "photo"
+        }
+      ]
+    },
+    {
+      "id": "wild-and-free",
+      "forWho": {
+        "vi": "Dành cho dân chopper, café racer và những ai muốn nổi bật trên mọi cung đường.",
+        "en": "For chopper and café racer riders who want to stand out on every road."
+      },
+      "product": "tw-500tx-fc-mexican-butcher",
+      "cover": "/images/lifestyle/mexican-butcher-wide.jpg",
+      "name": "Wild & Free",
+      "line": "TW-500TX-FC Mexican Butcher",
+      "tagline": {
+        "vi": "Linh hồn Mexico x văn hoá đường phố Mỹ",
+        "en": "Mexican soul x American street culture"
+      },
+      "story": {
+        "vi": "Sinh ra trong garage giữa mùi dầu máy và cờ lê, Mexican Butcher là chiếc fullface vẽ tay dành cho những ai sống đúng chất chopper.",
+        "en": "Born in a garage among engine oil and wrenches, the Mexican Butcher is a hand-drawn full face for riders who live the chopper life."
+      },
+      "gallery": [
+        {
+          "src": "/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp",
+          "kind": "cutout"
+        },
+        {
+          "src": "/images/lifestyle/mood-full-face.jpg",
+          "kind": "photo"
+        },
+        {
+          "src": "/images/products/tw-500tx-f/gold.webp",
+          "kind": "cutout"
+        }
+      ]
+    },
+    {
+      "id": "ride-your-style",
+      "forWho": {
+        "vi": "Dành cho Gen Z, Millennials đi phố mỗi ngày, thích phong cách gọn nhẹ và tinh tế.",
+        "en": "For Gen Z and Millennials riding the city every day who like a light, refined look."
+      },
+      "product": "tw-786-city",
+      "cover": "/images/lifestyle/ride-your-style.jpg",
+      "name": "Ride Your Style",
+      "line": "City Collection",
+      "tagline": {
+        "vi": "Mỗi ngày là một chuyến đi",
+        "en": "Every day is a ride"
+      },
+      "story": {
+        "vi": "Một chiếc mũ 3/4 màu kem, chiếc kính bong bóng và con phố quen thuộc – phong cách không cần ồn ào, chỉ cần đúng là bạn.",
+        "en": "A cream 3/4 helmet, a bubble visor and your favourite street – style that needs no noise, just you."
+      },
+      "gallery": [
+        {
+          "src": "/images/lifestyle/mood-open-face.jpg",
+          "kind": "photo"
+        },
+        {
+          "src": "/images/products/tw-786-wind-rider/vanilla.webp",
+          "kind": "cutout"
+        },
+        {
+          "src": "/images/lifestyle/mood-large-size.jpg",
+          "kind": "photo"
+        }
+      ]
+    },
+    {
+      "id": "workshop-classics",
+      "forWho": {
+        "vi": "Dành cho người trân trọng đồ thủ công, thích những món đồ càng dùng càng đẹp.",
+        "en": "For riders who value handcraft and things that get better with age."
+      },
+      "product": "tw-786-artisan-stripe",
+      "cover": "/images/lifestyle/workshop-wide.jpg",
+      "name": "Workshop Classics",
+      "line": "TW-786 Artisan",
+      "tagline": {
+        "vi": "Thủ công tỉ mỉ, đẹp theo năm tháng",
+        "en": "Hand-finished, better with age"
+      },
+      "story": {
+        "vi": "Chỉ vàng đồng kẻ tay, viền da khâu tay và huy hiệu SEAGULL mạ vàng – những chi tiết nhỏ làm nên một chiếc mũ đáng giữ lâu dài.",
+        "en": "Hand-painted gold pinstripes, hand-stitched leather trim and a gold SEAGULL badge – small details that make a helmet worth keeping."
+      },
+      "gallery": [
+        {
+          "src": "/images/products/tw-786-artisan-stripe/milk-tea.webp",
+          "kind": "cutout"
+        },
+        {
+          "src": "/images/products/tw-786-artisan/ultimate-matte-black.webp",
+          "kind": "cutout"
+        },
+        {
+          "src": "/images/products/tw-777p/ivory.webp",
+          "kind": "cutout"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "nhan-biet-mu-bao-hiem-chinh-hang",
+      "cover": "/images/lifestyle/mood-open-face.jpg",
+      "date": "2026-10-14",
+      "helmets": [
+        "/images/products/tw-777p/ivory.webp"
+      ],
+      "tag": {
+        "vi": "Cẩm nang",
+        "en": "Guide"
+      },
+      "title": {
+        "vi": "Cách nhận biết mũ bảo hiểm chính hãng chỉ trong 1 phút",
+        "en": "How to spot a genuine helmet in one minute"
+      },
+      "excerpt": {
+        "vi": "Tem hợp quy, nhãn mác và độ dày lớp xốp – ba điểm cần kiểm tra trước khi xuống tiền.",
+        "en": "The conformity stamp, the label and the foam liner – three things to check before you pay."
+      },
+      "body": {
+        "vi": [
+          "Tem hợp quy: Mũ bảo hiểm chính hãng luôn có tem hợp quy CR dán trên thân mũ, kèm nhãn ghi rõ tên nhà sản xuất, cỡ mũ và ngày sản xuất.",
+          "Lớp xốp EPS: Gỡ nhẹ lớp lót, bạn sẽ thấy lớp xốp trắng dày, đặc và chắc tay. Mũ kém chất lượng thường chỉ có lớp xốp mỏng hoặc thậm chí không có.",
+          "Quai và khoá: Quai chắc, đường may đều, khoá cài chặt và không tự bung khi giật mạnh.",
+          "Tất cả sản phẩm tại SEAGULL HELMETS đều đủ tem và rõ nguồn gốc – bạn có thể yêu cầu nhân viên kiểm tra cùng ngay tại cửa hàng."
+        ],
+        "en": [
+          "Conformity stamp: A genuine helmet always carries the CR conformity stamp on the shell, plus a label showing the manufacturer, size and production date.",
+          "EPS foam: Lift the liner and you should see a thick, dense white foam layer. Poor-quality helmets often have thin foam or none at all.",
+          "Strap and buckle: The strap should be sturdy with even stitching, and the buckle should stay closed when pulled hard.",
+          "Every helmet at SEAGULL HELMETS is certified with a clear origin – ask our staff to check it with you in store."
+        ]
+      }
+    },
+    {
+      "id": "tw-863-scrambler-tinh-than-off-road",
+      "date": "2026-10-09",
+      "helmets": [
+        "/images/products/tw-863/matte-black-stripe.webp",
+        "/images/products/tw-863/ivory.webp",
+        "/images/products/tw-863/silver-stripe.webp"
+      ],
+      "tag": {
+        "vi": "Sản phẩm mới",
+        "en": "New arrival"
+      },
+      "title": {
+        "vi": "TW-863 Scrambler – Tinh thần off-road cổ điển",
+        "en": "TW-863 Scrambler – Classic off-road spirit"
+      },
+      "excerpt": {
+        "vi": "Dáng fullface retro với sọc kẻ cổ điển, sẵn sàng cho cả phố thị lẫn đường đất.",
+        "en": "A retro full-face shape with classic stripes, ready for city streets and dirt roads alike."
+      },
+      "body": {
+        "vi": [
+          "TW-863 Scrambler mang hơi thở của những chiếc xe scrambler thập niên 70: cằm mũ gọn, đường sọc kẻ mảnh và các tông màu trung tính dễ phối.",
+          "Mũ có nhiều phiên bản: ngà, bạc, xi măng nhạt, trà sữa và đen nhám, kèm lựa chọn có sọc hoặc trơn.",
+          "Vỏ mũ cứng cáp, lớp lót êm và thông thoáng – phù hợp cho những chuyến đi dài cuối tuần."
+        ],
+        "en": [
+          "The TW-863 Scrambler carries the spirit of 1970s scrambler bikes: a compact chin bar, fine pinstripes and easy-to-match neutral colours.",
+          "It comes in ivory, silver, light cement, milk tea and matte black, with or without stripes.",
+          "A sturdy shell and soft, breathable liner make it a great fit for long weekend rides."
+        ]
+      }
+    },
+    {
+      "id": "ve-sinh-bao-quan-mu-bao-hiem",
+      "date": "2026-09-27",
+      "helmets": [
+        "/images/products/tw-786-artisan/silver.webp",
+        "/images/products/accessories/helmet-stand.webp",
+        "/images/products/tw-786-artisan/midnight-blue.webp"
+      ],
+      "tag": {
+        "vi": "Cẩm nang",
+        "en": "Guide"
+      },
+      "title": {
+        "vi": "Vệ sinh và bảo quản mũ bảo hiểm đúng cách",
+        "en": "How to clean and store your helmet properly"
+      },
+      "excerpt": {
+        "vi": "Vài thói quen nhỏ giúp chiếc mũ luôn thơm sạch, bền màu và giữ được khả năng bảo vệ.",
+        "en": "A few small habits keep your helmet fresh, colourfast and protective for longer."
+      },
+      "body": {
+        "vi": [
+          "Lớp lót: Tháo rời và giặt tay bằng nước ấm pha xà phòng nhẹ mỗi 2–3 tuần, phơi nơi thoáng mát, tránh nắng gắt.",
+          "Vỏ và kính: Lau bằng khăn mềm ẩm, không dùng xăng, cồn hay dung môi mạnh vì có thể làm mờ sơn và nứt kính.",
+          "Bảo quản: Đặt mũ trên giá đỡ, tránh treo trên gương xe hoặc để trong cốp nóng lâu ngày. Sau một va chạm mạnh, hãy thay mũ mới dù bề ngoài còn nguyên vẹn."
+        ],
+        "en": [
+          "Liner: Remove it and hand-wash in warm, mildly soapy water every 2–3 weeks, then dry in the shade.",
+          "Shell and visor: Wipe with a soft damp cloth. Avoid petrol, alcohol or strong solvents, which can dull paint and crack visors.",
+          "Storage: Keep the helmet on a stand rather than hanging it on a mirror or leaving it in a hot seat compartment. After a hard impact, replace it even if it looks intact."
+        ]
+      }
+    },
+    {
+      "id": "phoi-do-voi-mu-3-4-di-pho",
+      "cover": "/images/lifestyle/mood-three-quarter.jpg",
+      "date": "2026-09-10",
+      "helmets": [
+        "/images/products/tw-786-city/macchiato.webp",
+        "/images/products/tw-786-city/basil-green.webp"
+      ],
+      "tag": {
+        "vi": "Phong cách",
+        "en": "Style"
+      },
+      "title": {
+        "vi": "5 cách phối đồ với mũ 3/4 cho ngày đi phố",
+        "en": "5 ways to style a 3/4 helmet for the city"
+      },
+      "excerpt": {
+        "vi": "Từ sơ mi linen đến áo khoác da – mũ 3/4 cổ điển hợp với nhiều phong cách hơn bạn nghĩ.",
+        "en": "From linen shirts to leather jackets – a classic 3/4 helmet suits more looks than you think."
+      },
+      "body": {
+        "vi": [
+          "Tông kem, trà sữa: Kết hợp với sơ mi linen và quần kaki cho vẻ thanh lịch kiểu châu Âu.",
+          "Tông xanh húng quế, olive: Đi cùng áo khoác dù hoặc jacket bomber cho chất phượt nhẹ nhàng.",
+          "Tông đen nhám: Hợp với áo khoác da và boots – cá tính, mạnh mẽ.",
+          "Mẹo nhỏ: Thêm kính bong bóng hoặc khăn bandana để tạo điểm nhấn cho cả bộ trang phục."
+        ],
+        "en": [
+          "Cream and milk tea: Pair with a linen shirt and chinos for an elegant European look.",
+          "Basil green and olive: Go with a parka or bomber jacket for a relaxed road-trip vibe.",
+          "Matte black: Match with a leather jacket and boots – bold and confident.",
+          "Tip: Add a bubble visor or a bandana as a finishing touch."
+        ]
+      }
+    },
+    {
+      "id": "tw-780-cartoon-mu-tre-em",
+      "date": "2026-09-03",
+      "helmets": [
+        "/images/products/tw-780-cartoon/baby-blue-dino.webp",
+        "/images/products/tw-780-cartoon/pink-bear.webp",
+        "/images/products/tw-780-cartoon/yellow-dino.webp"
+      ],
+      "tag": {
+        "vi": "Bộ sưu tập",
+        "en": "Collection"
+      },
+      "title": {
+        "vi": "TW-780 Cartoon – Mũ trẻ em ngộ nghĩnh cho bé mê xe",
+        "en": "TW-780 Cartoon – Playful kids helmets for little riders"
+      },
+      "excerpt": {
+        "vi": "Khủng long, gấu và mèo con trên những gam màu pastel – bé thích đội, bố mẹ yên tâm.",
+        "en": "Dinosaurs, bears and kittens in pastel colours – kids love wearing them, parents feel safe."
+      },
+      "body": {
+        "vi": [
+          "Bộ sưu tập TW-780 Cartoon có hơn 10 phối màu với hình khủng long, gấu và mèo con dễ thương.",
+          "Mũ nhẹ, quai mềm có đệm cằm, kích thước vừa vặn với vòng đầu trẻ nhỏ.",
+          "Hãy để bé tự chọn màu mình thích – đó là cách đơn giản nhất để bé chịu đội mũ mỗi ngày."
+        ],
+        "en": [
+          "The TW-780 Cartoon collection comes in more than 10 colourways featuring cute dinosaurs, bears and kittens.",
+          "The helmets are light, with a soft padded chin strap and a size made for small heads.",
+          "Let your child pick their favourite colour – the easiest way to make wearing a helmet a habit."
+        ]
+      }
+    },
+    {
+      "id": "chon-kinh-chan-gio",
+      "date": "2026-08-21",
+      "helmets": [
+        "/images/products/accessories/bubble-visor.webp"
+      ],
+      "tag": {
+        "vi": "Cẩm nang",
+        "en": "Guide"
+      },
+      "title": {
+        "vi": "Kính chắn gió: trong, khói hay tráng gương?",
+        "en": "Visors: clear, smoked or mirrored?"
+      },
+      "excerpt": {
+        "vi": "Mỗi loại kính hợp với một điều kiện ánh sáng – chọn đúng để vừa đẹp vừa an toàn.",
+        "en": "Each visor suits different light – choose well to look good and stay safe."
+      },
+      "body": {
+        "vi": [
+          "Kính trong: Nhìn rõ nhất trong mọi điều kiện, nên dùng khi chạy đêm hoặc trời mưa.",
+          "Kính khói: Giảm chói khi trời nắng gắt, phù hợp đi phố ban ngày.",
+          "Kính tráng gương: Chống chói tốt và tạo điểm nhấn thời trang, nhưng không nên dùng vào ban đêm.",
+          "Kính bong bóng: Lựa chọn phong cách cho mũ 3/4 cổ điển – nhớ chọn loại có lớp chống tia UV."
+        ],
+        "en": [
+          "Clear: The best visibility in all conditions – the one to use at night or in the rain.",
+          "Smoked: Cuts glare on bright days, ideal for daytime city rides.",
+          "Mirrored: Great glare control and a stylish touch, but not for night riding.",
+          "Bubble visor: The stylish choice for a classic 3/4 helmet – pick one with UV protection."
+        ]
+      }
+    },
+    {
+      "id": "checklist-do-phuot-3-ngay",
+      "cover": "/images/lifestyle/mood-full-face.jpg",
+      "date": "2026-08-05",
+      "helmets": [
+        "/images/products/tw-500tx-f/matte-black.webp"
+      ],
+      "tag": {
+        "vi": "Phượt",
+        "en": "Road trip"
+      },
+      "title": {
+        "vi": "Checklist đồ cần mang cho chuyến phượt 3 ngày",
+        "en": "Packing checklist for a 3-day road trip"
+      },
+      "excerpt": {
+        "vi": "Gọn nhẹ nhưng đủ dùng – danh sách giúp bạn không bỏ quên thứ gì quan trọng.",
+        "en": "Light but complete – a list so you never forget the essentials."
+      },
+      "body": {
+        "vi": [
+          "Bảo hộ: Mũ fullface hoặc 3/4 có kính, găng tay, áo khoác chống gió, áo mưa bộ.",
+          "Giấy tờ: CCCD, bằng lái, đăng ký xe, bảo hiểm xe máy và một ít tiền mặt.",
+          "Dụng cụ: Bộ vá lốp nhanh, dây ràng đồ, sạc dự phòng, đèn pin nhỏ.",
+          "Cá nhân: Thuốc cơ bản, kem chống nắng, khăn bandana và nước uống."
+        ],
+        "en": [
+          "Protection: A full-face or 3/4 helmet with a visor, gloves, a windproof jacket and a rain suit.",
+          "Documents: ID card, licence, bike registration, insurance and some cash.",
+          "Tools: A quick tyre-repair kit, bungee straps, a power bank and a small torch.",
+          "Personal: Basic medicine, sunscreen, a bandana and water."
+        ]
+      }
+    },
+    {
+      "id": "ra-mat-tw-500tx-fc-mexican-butcher",
+      "featured": true,
+      "cover": "/images/lifestyle/mexican-butcher-wide.jpg",
+      "date": "2026-10-05",
+      "helmets": [
+        "/images/products/tw-500tx-fc-mexican-butcher/matte-iron.webp"
+      ],
+      "tag": {
+        "vi": "Sản phẩm mới",
+        "en": "New arrival"
+      },
+      "title": {
+        "vi": "Ra mắt TW-500TX-FC “Mexican Butcher” – Wild & Free",
+        "en": "Introducing TW-500TX-FC “Mexican Butcher” – Wild & Free"
+      },
+      "excerpt": {
+        "vi": "Sự giao thoa giữa linh hồn Mexico và văn hoá đường phố Mỹ trên một chiếc mũ fullface đầy cá tính.",
+        "en": "Mexican soul meets American street culture on a full-face helmet full of character."
+      },
+      "body": {
+        "vi": [
+          "SEAGULL HELMETS chính thức giới thiệu TW-500TX-FC “Mexican Butcher” – mẫu mũ fullface mang tinh thần “Wild & Free” dành cho những tay lái yêu tự do.",
+          "Hoạ tiết vẽ tay đậm chất chopper với những dải băng rôn, lửa và đầu lâu cách điệu được in sắc nét trên nền sắt nhám. Lớp phủ bảo vệ giúp hoạ tiết bền đẹp theo thời gian, chống bám bụi và dễ vệ sinh.",
+          "Về an toàn, TW-500TX-FC sử dụng vỏ ABS chịu lực, lớp mút EPS hấp thụ xung lực và kính chắn gió chống tia UV. Lót trong có thể tháo rời để giặt – đặc biệt tiện lợi cho những chuyến phượt nhiều ngày.",
+          "Sản phẩm hiện đã có mặt tại cửa hàng 68 Út Tịch, Tân Sơn Nhất. Ghé thử trực tiếp hoặc nhắn tin fanpage để được tư vấn size miễn phí."
+        ],
+        "en": [
+          "SEAGULL HELMETS proudly introduces the TW-500TX-FC “Mexican Butcher” – a full-face helmet with a “Wild & Free” spirit for riders who love freedom.",
+          "Hand-drawn chopper-style artwork with banners, flames and stylised skulls is printed crisply on a matte iron base. The protective clear coat keeps the artwork crisp, resists dust and is easy to clean.",
+          "For safety, the TW-500TX-FC uses an impact-resistant ABS shell, an EPS liner that absorbs energy and a UV-protected visor. The removable liner is washable – ideal for multi-day road trips.",
+          "Available now at our store at 68 Út Tịch, Tân Sơn Nhất. Drop by to try it on, or message our fanpage for free sizing advice."
+        ]
+      }
+    },
+    {
+      "id": "tw-786-flying-tigers-tri-an-huyen-thoai",
+      "spotlight": true,
+      "cover": "/images/lifestyle/flying-tigers-wide.jpg",
+      "date": "2026-09-18",
+      "helmets": [
+        "/images/products/tw-786-flying-tigers/silver.webp",
+        "/images/products/tw-786-flying-tigers/cream.webp",
+        "/images/products/tw-786-flying-tigers/olive.webp"
+      ],
+      "tag": {
+        "vi": "Bộ sưu tập",
+        "en": "Collection"
+      },
+      "title": {
+        "vi": "TW-786 Flying Tigers – Tri ân huyền thoại, tự do bay cao",
+        "en": "TW-786 Flying Tigers – Honouring a legend, riding free"
+      },
+      "excerpt": {
+        "vi": "Ba phối màu bạc, xanh quân đội và kem – lấy cảm hứng từ phi đội Flying Tigers huyền thoại.",
+        "en": "Silver, army green and cream – inspired by the legendary Flying Tigers squadron."
+      },
+      "body": {
+        "vi": [
+          "“Ride with Legend” – đó là thông điệp mà bộ sưu tập TW-786 Flying Tigers muốn gửi gắm. Hình ảnh chú hổ có cánh và ngôi sao cổ điển gợi nhớ tới phi đội huyền thoại, nay xuất hiện trên chiếc mũ 3/4 thanh lịch.",
+          "Bộ sưu tập gồm ba phối màu Bạc, Xanh rêu và Kem, cùng phiên bản đặc biệt Sky Guardians khắc hoạ chiếc tiêm kích cổ điển. Mỗi màu đều mang một cá tính riêng, phù hợp với nhiều dòng xe từ cub, café racer đến xe tay ga cổ.",
+          "Đừng quên kết hợp với kính bong bóng để hoàn thiện phong cách retro và che chắn gió bụi tốt hơn."
+        ],
+        "en": [
+          "“Ride with Legend” is the message behind the TW-786 Flying Tigers collection. The winged tiger and classic star recall the legendary squadron, now on an elegant 3/4 helmet.",
+          "The collection comes in Silver, Olive and Cream, plus a special Sky Guardians edition featuring a vintage fighter plane. Each has its own personality and suits bikes from cubs and café racers to classic scooters.",
+          "Pair it with a bubble visor to complete the retro look and get better wind and dust protection."
+        ]
+      }
+    },
+    {
+      "id": "tw-786-wind-rider-chu-soi-duoi-gio",
+      "date": "2026-08-30",
+      "helmets": [
+        "/images/products/tw-786-wind-rider/basil-green.webp",
+        "/images/products/tw-786-wind-rider/vanilla.webp",
+        "/images/products/tw-786-wind-rider/magenta.webp"
+      ],
+      "tag": {
+        "vi": "Sản phẩm mới",
+        "en": "New arrival"
+      },
+      "title": {
+        "vi": "TW-786 Wind Rider – Chú sói đuổi gió cho tâm hồn tự do",
+        "en": "TW-786 Wind Rider – The wind-chasing wolf for free spirits"
+      },
+      "excerpt": {
+        "vi": "Phiên bản tinh nghịch của dòng TW-786 dành cho những người trẻ thích lang thang khám phá.",
+        "en": "A playful TW-786 edition for young riders who love to wander and explore."
+      },
+      "body": {
+        "vi": [
+          "Nếu Flying Tigers mang vẻ hoài cổ, thì Wind Rider lại trẻ trung và tinh nghịch hơn với hình ảnh chú sói nhỏ cưỡi xe “đuổi theo gió”.",
+          "Bốn tông màu trắng vani, đỏ sen, xanh húng quế và vàng mù tạt, giữ trọn form dáng 3/4 cổ điển nhẹ nhàng của TW-786. Đây là lựa chọn lý tưởng cho Gen Z – những người xem mỗi chuyến đi là một câu chuyện."
+        ],
+        "en": [
+          "Where Flying Tigers is nostalgic, Wind Rider is youthful and playful, featuring a little wolf riding off to “chase the wind”.",
+          "Four colours – vanilla, magenta, basil green and mustard – keep the light, classic 3/4 shape of the TW-786. An ideal pick for Gen Z riders who see every trip as a story."
+        ]
+      }
+    },
+    {
+      "id": "cach-chon-size-mu-bao-hiem",
+      "cover": "/images/lifestyle/workshop-wide.jpg",
+      "date": "2026-08-12",
+      "helmets": [
+        "/images/products/tw-786-city/macchiato.webp",
+        "/images/products/tw-500tx-fc/matte-black.webp",
+        "/images/products/tw-781m/rose.webp"
+      ],
+      "tag": {
+        "vi": "Cẩm nang",
+        "en": "Guide"
+      },
+      "title": {
+        "vi": "Cách chọn size mũ bảo hiểm chuẩn trong 3 bước",
+        "en": "How to choose the right helmet size in 3 steps"
+      },
+      "excerpt": {
+        "vi": "Một chiếc mũ vừa vặn không chỉ thoải mái mà còn quyết định khả năng bảo vệ khi có va chạm.",
+        "en": "A well-fitting helmet is not only comfortable – it determines how well it protects you in a crash."
+      },
+      "body": {
+        "vi": [
+          "Bước 1 – Đo vòng đầu: Dùng thước dây đo vòng quanh đầu, ngay trên lông mày khoảng 2 cm và qua phần nhô ra phía sau đầu. Tham khảo: S (55–56 cm), M (57–58 cm), L (59–60 cm), XL (61–62 cm), XXL (63–64 cm).",
+          "Bước 2 – Đội thử: Mũ vừa vặn sẽ ôm sát đầu, má hơi bị ép nhẹ, không có khoảng trống giữa trán và lớp lót. Khi lắc đầu, mũ không xoay lệch.",
+          "Bước 3 – Kiểm tra quai: Cài quai và chỉnh sao cho chỉ luồn vừa 1–2 ngón tay giữa quai và cằm. Thử đẩy mũ về phía trước – mũ không được tuột khỏi đầu.",
+          "Bạn có thể ghé cửa hàng để được nhân viên đo và tư vấn trực tiếp hoàn toàn miễn phí."
+        ],
+        "en": [
+          "Step 1 – Measure your head: Wrap a tape measure around your head about 2 cm above your eyebrows and over the widest part at the back. Guide: S (55–56 cm), M (57–58 cm), L (59–60 cm), XL (61–62 cm), XXL (63–64 cm).",
+          "Step 2 – Try it on: A good fit feels snug all around, with slight pressure on the cheeks and no gap between your forehead and the liner. The helmet should not rotate when you shake your head.",
+          "Step 3 – Check the strap: Fasten it so only 1–2 fingers fit between the strap and your chin. Push the helmet forward – it should not roll off.",
+          "Visit our store and our staff will measure and advise you for free."
+        ]
+      }
+    },
+    {
+      "id": "kinh-nghiem-phuot-xe-may",
+      "spotlight": true,
+      "cover": "/images/lifestyle/ride-your-style.jpg",
+      "date": "2026-07-25",
+      "helmets": [
+        "/images/products/tw-863/matte-black-white-stripe.webp",
+        "/images/products/tw-980/flame-midnight-blue.webp"
+      ],
+      "tag": {
+        "vi": "Phượt",
+        "en": "Road trip"
+      },
+      "title": {
+        "vi": "5 lưu ý an toàn cho chuyến phượt xe máy đầu tiên",
+        "en": "5 safety tips for your first motorbike road trip"
+      },
+      "excerpt": {
+        "vi": "Chuẩn bị kỹ lưỡng để mỗi cung đường là một kỷ niệm đẹp, không phải nỗi lo.",
+        "en": "Prepare well so every road becomes a great memory, not a worry."
+      },
+      "body": {
+        "vi": [
+          "1. Chọn mũ bảo hiểm phù hợp: Với những cung đường dài, mũ fullface hoặc 3/4 kèm kính chắn gió là lựa chọn an toàn nhất.",
+          "2. Kiểm tra xe trước khi đi: Lốp, phanh, dầu máy, đèn và xích cần được kiểm tra kỹ.",
+          "3. Trang bị bảo hộ: Áo khoác dày, găng tay, giày cao cổ giúp giảm chấn thương khi có sự cố.",
+          "4. Lên lịch trình hợp lý: Không chạy quá 250 km mỗi ngày và tránh đi đêm ở đường đèo.",
+          "5. Đi theo nhóm: Luôn có bạn đồng hành, chia sẻ vị trí cho người thân trong suốt hành trình."
+        ],
+        "en": [
+          "1. Choose the right helmet: For long rides, a full-face or 3/4 helmet with a visor is the safest choice.",
+          "2. Check your bike: Inspect tyres, brakes, oil, lights and chain before you leave.",
+          "3. Wear protective gear: A thick jacket, gloves and boots reduce injuries if something goes wrong.",
+          "4. Plan sensibly: Ride no more than 250 km a day and avoid mountain passes at night.",
+          "5. Ride in a group: Always have a companion and share your location with family throughout the trip."
+        ]
+      }
+    }
+  ]
+}
