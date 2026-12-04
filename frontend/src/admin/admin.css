@@ -28,12 +28,25 @@
   --adm-radius: 10px;
   --adm-shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
 
-  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Be Vietnam Pro', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   color: var(--adm-text);
   background: var(--adm-bg);
   min-height: 100vh;
   font-size: 14px;
   line-height: 1.5;
+}
+
+.adm-shell h1,
+.adm-shell h2,
+.adm-shell h3,
+.adm-shell h4,
+.adm-login-page h1,
+.adm-login-page h2,
+.adm-login-page h3,
+.adm-login-page h4 {
+  font-family: 'Saira', 'Be Vietnam Pro', sans-serif;
+  color: var(--adm-text);
+  letter-spacing: 0.01em;
 }
 
 .adm-shell[data-theme='dark'] {
