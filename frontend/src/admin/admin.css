@@ -79,17 +79,22 @@
   color: #fff;
 }
 
-.adm-brand__badge {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
-  background: var(--adm-accent);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: 15px;
+.adm-brand__logo {
+  height: 36px;
+  width: auto;
+  max-width: 96px;
+  object-fit: contain;
   flex-shrink: 0;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 3px 6px;
+}
+
+.adm-login-logo {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .adm-brand__text strong {

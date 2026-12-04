@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { useAdminAuth } from '../AdminAuthContext'
+import { mediaUrl } from '../../utils/media'
 import '../admin.css'
 
 export default function AdminLogin() {
@@ -39,7 +40,7 @@ export default function AdminLogin() {
   return (
     <div className="adm-login-page">
       <div className="adm-login-box">
-        <div className="adm-brand__badge">SG</div>
+        <img className="adm-login-logo" src={mediaUrl('/images/logo.webp')} alt="SEAGULL HELMETS" />
         <h1>SEAGULL Admin</h1>
         <p>Đăng nhập để quản lý đơn hàng, sản phẩm và nội dung cửa hàng.</p>
 
