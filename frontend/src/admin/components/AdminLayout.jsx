@@ -18,7 +18,6 @@ import {
   Users,
 } from 'lucide-react'
 import { useAdminAuth } from '../AdminAuthContext'
-import { mediaUrl } from '../../utils/media'
 import '../admin.css'
 
 const PAGE_TITLES = {
@@ -76,7 +75,6 @@ export default function AdminLayout() {
 
       <aside className={`adm-sidebar ${sidebarOpen ? 'is-open' : ''}`}>
         <Link to="/admin" className="adm-brand">
-          <img className="adm-brand__logo" src={mediaUrl('/images/logo.webp')} alt="SEAGULL HELMETS" />
           <div className="adm-brand__text">
             <strong>SEAGULL ADMIN</strong>
             <small>Helmet Operations</small>

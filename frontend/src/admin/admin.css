@@ -112,8 +112,11 @@
 
 .adm-brand__text strong {
   display: block;
-  font-size: 14px;
-  letter-spacing: 0.04em;
+  font-family: 'Saira', 'Be Vietnam Pro', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
 }
 
 .adm-brand__text small {
