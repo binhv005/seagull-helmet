@@ -3,6 +3,7 @@ import { requireAuth, requireRole } from '../middlewares/authMiddleware.js'
 import { authRateLimiter } from '../middlewares/rateLimiter.js'
 import { validate } from '../middlewares/validate.js'
 import {
+  adminListQuerySchema,
   adminLoginSchema,
   changePasswordSchema,
   createAdminUserSchema,
@@ -40,10 +41,10 @@ router.post('/auth/change-password', validate(changePasswordSchema, 'body'), adm
 router.post('/auth/logout', adminAuthController.logout)
 
 // Dashboard (all authenticated admin roles)
-router.get('/dashboard', adminDashboardController.getOverview)
+router.get('/dashboard', validate(adminListQuerySchema, 'query'), adminDashboardController.getOverview)
 
 // Orders
-router.get('/orders', adminOperationsController.listOrders)
+router.get('/orders', validate(adminListQuerySchema, 'query'), adminOperationsController.listOrders)
 router.get('/orders/:id', adminOperationsController.getOrder)
 router.patch(
   '/orders/:id/status',
@@ -54,7 +55,7 @@ router.patch(
 router.delete('/orders/:id', requireRole('super_admin', 'admin'), adminOperationsController.deleteOrder)
 
 // Contacts
-router.get('/contacts', adminOperationsController.listContacts)
+router.get('/contacts', validate(adminListQuerySchema, 'query'), adminOperationsController.listContacts)
 router.patch(
   '/contacts/:id/status',
   requireRole('super_admin', 'admin', 'staff'),
@@ -80,7 +81,7 @@ router.put(
 router.delete('/categories/:id', requireRole('super_admin', 'admin'), adminCatalogController.deleteCategory)
 
 // Products
-router.get('/products', adminCatalogController.listProducts)
+router.get('/products', validate(adminListQuerySchema, 'query'), adminCatalogController.listProducts)
 router.get('/products/:id', adminCatalogController.getProduct)
 router.post(
   '/products',
@@ -113,7 +114,7 @@ router.put(
 router.delete('/collections/:id', requireRole('super_admin', 'admin'), adminCatalogController.deleteCollection)
 
 // News
-router.get('/news', adminCatalogController.listNews)
+router.get('/news', validate(adminListQuerySchema, 'query'), adminCatalogController.listNews)
 router.post(
   '/news',
   requireRole('super_admin', 'admin'),
@@ -138,7 +139,7 @@ router.put(
 )
 
 // Admin Users (RBAC protected)
-router.get('/users', requireRole('super_admin', 'admin'), adminSystemController.listUsers)
+router.get('/users', requireRole('super_admin', 'admin'), validate(adminListQuerySchema, 'query'), adminSystemController.listUsers)
 router.get('/users/:id', requireRole('super_admin', 'admin'), adminSystemController.getUser)
 router.post(
   '/users',
@@ -161,6 +162,6 @@ router.patch(
 router.delete('/users/:id', requireRole('super_admin'), adminSystemController.deleteUser)
 
 // Audit Logs
-router.get('/audit-logs', requireRole('super_admin', 'admin'), adminSystemController.listAuditLogs)
+router.get('/audit-logs', requireRole('super_admin', 'admin'), validate(adminListQuerySchema, 'query'), adminSystemController.listAuditLogs)
 
 export default router

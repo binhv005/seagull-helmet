@@ -68,13 +68,13 @@ export function CartProvider({ children }) {
       const k = key({ id, variant, size })
       setItems((prev) => {
         const existing = prev.find((i) => key(i) === k)
-        if (existing) return prev.map((i) => (i === existing ? { ...i, qty: i.qty + qty } : i))
-        return [...prev, { id, variant, size, qty }]
+        if (existing) return prev.map((i) => (i === existing ? { ...i, qty: Math.min(99, i.qty + qty) } : i))
+        return [...prev, { id, variant, size, qty: Math.min(99, Math.max(1, qty)) }]
       })
       setToast(true)
     }
     const update = (line, qty) =>
-      setItems((prev) => prev.map((i) => (key(i) === key(line) ? { ...i, qty: Math.max(1, qty) } : i)))
+      setItems((prev) => prev.map((i) => (key(i) === key(line) ? { ...i, qty: Math.min(99, Math.max(1, qty)) } : i)))
     const remove = (line) => setItems((prev) => prev.filter((i) => key(i) !== key(line)))
     const clear = () => setItems([])
 

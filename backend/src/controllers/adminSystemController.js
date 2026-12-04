@@ -154,6 +154,7 @@ export const adminSystemController = {
     }
 
     target.passwordHash = await bcrypt.hash(req.body.newPassword, 10)
+    target.tokenVersion = (target.tokenVersion ?? 0) + 1
     await target.save()
 
     await recordAuditLog({

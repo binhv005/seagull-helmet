@@ -83,6 +83,7 @@ export const adminAuthController = {
     }
 
     user.passwordHash = await bcrypt.hash(newPassword, 10)
+    user.tokenVersion = (user.tokenVersion ?? 0) + 1
     await user.save()
 
     await recordAuditLog({
@@ -97,6 +98,7 @@ export const adminAuthController = {
   }),
 
   logout: asyncHandler(async (req, res) => {
+    await AdminUser.updateOne({ _id: req.admin.id }, { $inc: { tokenVersion: 1 } })
     await recordAuditLog({
       req,
       action: 'LOGOUT',

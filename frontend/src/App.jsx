@@ -15,6 +15,8 @@ import NewsDetail from './pages/NewsDetail'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
 import AdminRoutes from './admin/AdminRoutes'
+import { StoreProvider } from './context/StoreContext'
+import { CartProvider } from './context/CartContext'
 
 // old /gio-hang links: go home and ask the drawer to open
 function OpenCart() {
@@ -32,27 +34,29 @@ function ScrollToTop() {
 
 function StorefrontApp() {
   return (
-    <>
-      <ScrollReveal />
-      <Header />
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/san-pham" element={<Products />} />
-          <Route path="/san-pham/:id" element={<ProductDetail />} />
-          <Route path="/gio-hang" element={<OpenCart />} />
-          <Route path="/lookbook" element={<Lookbook />} />
-          <Route path="/gioi-thieu" element={<About />} />
-          <Route path="/tin-tuc" element={<News />} />
-          <Route path="/tin-tuc/:id" element={<NewsDetail />} />
-          <Route path="/lien-he" element={<Contact />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </main>
-      <Footer />
-      <CartDrawer />
-      <FloatingContact />
-    </>
+    <StoreProvider>
+      <CartProvider>
+        <ScrollReveal />
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/san-pham" element={<Products />} />
+            <Route path="/san-pham/:id" element={<ProductDetail />} />
+            <Route path="/gio-hang" element={<OpenCart />} />
+            <Route path="/lookbook" element={<Lookbook />} />
+            <Route path="/gioi-thieu" element={<About />} />
+            <Route path="/tin-tuc" element={<News />} />
+            <Route path="/tin-tuc/:id" element={<NewsDetail />} />
+            <Route path="/lien-he" element={<Contact />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </main>
+        <Footer />
+        <CartDrawer />
+        <FloatingContact />
+      </CartProvider>
+    </StoreProvider>
   )
 }
 

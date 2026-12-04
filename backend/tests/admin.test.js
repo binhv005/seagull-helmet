@@ -229,4 +229,59 @@ describe('SEAGULL HELMETS Admin API & RBAC', () => {
       .expect(200)
     assert.ok(logsRes.body.data.items.length >= 5)
   })
+
+  it('prevents query object injection, javascript: URLs, duplicate variants, and revokes JWT on logout', async () => {
+    // BUG-001: query object injection -> 400
+    await request(app)
+      .get('/api/admin/orders?status[$ne]=cancelled')
+      .set('Authorization', `Bearer ${superToken}`)
+      .expect(400)
+
+    // BUG-004: javascript: URL in store settings -> 400
+    const curStore = (await request(app).get('/api/admin/store').set('Authorization', `Bearer ${superToken}`)).body.data
+    await request(app)
+      .put('/api/admin/store')
+      .set('Authorization', `Bearer ${superToken}`)
+      .send({ ...curStore, facebook: 'javascript:alert(1)' })
+      .expect(400)
+
+    // BUG-005: duplicate variant IDs -> 400
+    await request(app)
+      .post('/api/admin/products')
+      .set('Authorization', `Bearer ${superToken}`)
+      .send({
+        id: 'dup-var-test',
+        sku: 'DUP-1',
+        category: 'full-face',
+        price: 1000000,
+        sizes: ['M'],
+        variants: [
+          { id: 'same-id', image: '/images/logo.webp', color: { vi: 'Đen 1', en: 'Black 1' }, colorFamily: 'black' },
+          { id: 'same-id', image: '/images/logo.webp', color: { vi: 'Đen 2', en: 'Black 2' }, colorFamily: 'black' },
+        ],
+        name: { vi: 'Dup', en: 'Dup' },
+        short: { vi: 'Dup', en: 'Dup' },
+        desc: { vi: 'Dup', en: 'Dup' },
+      })
+      .expect(400)
+
+    // BUG-003: duplicate order line items merged into 1
+    const dupOrder = await request(app)
+      .post('/api/orders')
+      .send({
+        name: 'Khách Gộp Dòng',
+        phone: '0901234567',
+        address: '68 Út Tịch, TP.HCM',
+        items: [
+          { productId: 'tw-786-city', variantId: 'basil-green', size: 'L', quantity: 1 },
+          { productId: 'tw-786-city', variantId: 'basil-green', size: 'L', quantity: 2 },
+        ],
+      })
+      .expect(201)
+    assert.equal(dupOrder.body.data.itemCount, 3)
+
+    // BUG-002: logout revokes JWT immediately
+    await request(app).post('/api/admin/auth/logout').set('Authorization', `Bearer ${superToken}`).expect(200)
+    await request(app).get('/api/admin/auth/me').set('Authorization', `Bearer ${superToken}`).expect(401)
+  })
 })

@@ -9,6 +9,7 @@ export function signAdminToken(user) {
       sub: user._id.toString(),
       username: user.username,
       role: user.role,
+      tv: user.tokenVersion ?? 0,
     },
     env.jwtSecret,
     { expiresIn: env.jwtExpiresIn }
@@ -41,6 +42,10 @@ export async function requireAuth(req, _res, next) {
 
     if (!user.isActive) {
       throw new AppError(403, 'ACCOUNT_LOCKED', 'Tài khoản của bạn đã bị khóa.')
+    }
+
+    if ((payload.tv ?? 0) !== (user.tokenVersion ?? 0)) {
+      throw new AppError(401, 'TOKEN_REVOKED', 'Phiên đăng nhập đã hết hiệu lực. Vui lòng đăng nhập lại.')
     }
 
     req.admin = {
