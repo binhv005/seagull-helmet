@@ -23,8 +23,9 @@ frontend/public/video/
 *.mov
 *.webm
 
-# Documentation / Markdown files (not pushed to Git)
+# Documentation / Markdown files (only track root README.md)
 *.md
+!/README.md
 
 # Local asset-processing scripts (not needed in Git)
 frontend/scripts/
