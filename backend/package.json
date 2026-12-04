@@ -8,6 +8,7 @@
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "seed": "node database/seeds/seed.js",
+    "seed:demo": "node database/seeds/seedAdminDemo.js",
     "db:reset": "node database/seeds/seed.js --reset",
     "upload:media": "node scripts/uploadToCloudinary.js",
     "test": "node --test tests/*.test.js"
