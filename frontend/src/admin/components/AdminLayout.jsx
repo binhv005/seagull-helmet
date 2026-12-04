@@ -1,5 +1,22 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
+import {
+  Activity,
+  ExternalLink,
+  FolderTree,
+  Images,
+  LayoutDashboard,
+  LogOut,
+  Menu,
+  MessageSquare,
+  Moon,
+  Newspaper,
+  Package,
+  ShoppingBag,
+  Store,
+  Sun,
+  Users,
+} from 'lucide-react'
 import { useAdminAuth } from '../AdminAuthContext'
 import { mediaUrl } from '../../utils/media'
 import '../admin.css'
@@ -69,43 +86,53 @@ export default function AdminLayout() {
         <nav className="adm-nav">
           <div className="adm-nav__group">Vận hành</div>
           <NavLink to="/admin" end className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Tổng quan
+            <LayoutDashboard size={17} strokeWidth={1.9} />
+            <span>Tổng quan</span>
           </NavLink>
           <NavLink to="/admin/orders" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Đơn hàng
+            <ShoppingBag size={17} strokeWidth={1.9} />
+            <span>Đơn hàng</span>
           </NavLink>
           <NavLink to="/admin/contacts" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Liên hệ & Tư vấn
+            <MessageSquare size={17} strokeWidth={1.9} />
+            <span>Liên hệ & Tư vấn</span>
           </NavLink>
 
           <div className="adm-nav__group">Nội dung & Kho hàng</div>
           <NavLink to="/admin/products" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Sản phẩm
+            <Package size={17} strokeWidth={1.9} />
+            <span>Sản phẩm</span>
           </NavLink>
           <NavLink to="/admin/categories" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Danh mục
+            <FolderTree size={17} strokeWidth={1.9} />
+            <span>Danh mục</span>
           </NavLink>
           <NavLink to="/admin/collections" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Lookbook
+            <Images size={17} strokeWidth={1.9} />
+            <span>Lookbook</span>
           </NavLink>
           <NavLink to="/admin/news" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Tin tức & Cẩm nang
+            <Newspaper size={17} strokeWidth={1.9} />
+            <span>Tin tức & Cẩm nang</span>
           </NavLink>
 
           <div className="adm-nav__group">Hệ thống</div>
           <NavLink to="/admin/store" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-            Cài đặt cửa hàng
+            <Store size={17} strokeWidth={1.9} />
+            <span>Cài đặt cửa hàng</span>
           </NavLink>
           {hasRole('super_admin', 'admin') && (
             <>
               <NavLink to="/admin/users" className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}>
-                Tài khoản Admin
+                <Users size={17} strokeWidth={1.9} />
+                <span>Tài khoản Admin</span>
               </NavLink>
               <NavLink
                 to="/admin/audit-logs"
                 className={({ isActive }) => `adm-nav__link ${isActive ? 'is-active' : ''}`}
               >
-                Nhật ký hoạt động
+                <Activity size={17} strokeWidth={1.9} />
+                <span>Nhật ký hoạt động</span>
               </NavLink>
             </>
           )}
@@ -113,7 +140,8 @@ export default function AdminLayout() {
 
         <div className="adm-sidebar__footer">
           <a href="/" target="_blank" rel="noreferrer" className="adm-nav__link">
-            ↗ Xem Storefront
+            <ExternalLink size={17} strokeWidth={1.9} />
+            <span>Xem Storefront</span>
           </a>
           <button
             type="button"
@@ -121,7 +149,8 @@ export default function AdminLayout() {
             style={{ background: 'none', border: 'none', cursor: 'pointer', textAlign: 'left', width: '100%' }}
             onClick={handleLogout}
           >
-            ⎋ Đăng xuất
+            <LogOut size={17} strokeWidth={1.9} />
+            <span>Đăng xuất</span>
           </button>
         </div>
       </aside>
@@ -135,14 +164,22 @@ export default function AdminLayout() {
               onClick={() => setSidebarOpen((o) => !o)}
               aria-label="Mở menu"
             >
-              ☰
+              <Menu size={18} />
             </button>
             <h1 className="adm-header__title">{pageTitle}</h1>
           </div>
 
           <div className="adm-header__right">
             <button type="button" className="adm-btn adm-btn--sm" onClick={toggleTheme}>
-              {theme === 'light' ? '🌙 Tối' : '☀ Sáng'}
+              {theme === 'light' ? (
+                <>
+                  <Moon size={15} /> Tối
+                </>
+              ) : (
+                <>
+                  <Sun size={15} /> Sáng
+                </>
+              )}
             </button>
             <Link to="/admin/profile" className="adm-user-pill">
               <span className="adm-user-pill__avatar">{initials}</span>
